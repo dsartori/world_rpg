@@ -1,0 +1,5914 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03603426560313,
+              42.3128806918265
+            ],
+            [
+              -83.03600638036048,
+              42.312836879373116
+            ],
+            [
+              -83.03584717134434,
+              42.31258647887625
+            ],
+            [
+              -83.03533038517578,
+              42.31177427903978
+            ],
+            [
+              -83.0362279567658,
+              42.311453584282226
+            ],
+            [
+              -83.03771768882821,
+              42.31377777772139
+            ],
+            [
+              -83.0368175553713,
+              42.314098582370036
+            ],
+            [
+              -83.03603426560313,
+              42.3128806918265
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370182001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182002_area",
+                "label": "across Pelissier Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184003_area",
+                "label": "across Ouellette Avenue"
+              },
+              {
+                "to_poly_id": "block_35370206009_area",
+                "label": "across Ouellette Avenue #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206006_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0362279567658,
+              42.311453584282226
+            ],
+            [
+              -83.03724566596601,
+              42.3110947754251
+            ],
+            [
+              -83.0374323657992,
+              42.31136658062162
+            ],
+            [
+              -83.03753232340912,
+              42.3115246104218
+            ],
+            [
+              -83.03872896715991,
+              42.31341618601128
+            ],
+            [
+              -83.03771768882821,
+              42.31377777772139
+            ],
+            [
+              -83.0362279567658,
+              42.311453584282226
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370182002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182001_area",
+                "label": "across Pelissier Street"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182005_area",
+                "label": "across Victoria Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184002_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0374323657992,
+              42.31136658062162
+            ],
+            [
+              -83.0384448704186,
+              42.311003265650086
+            ],
+            [
+              -83.03976567063559,
+              42.313052989819134
+            ],
+            [
+              -83.03872896715991,
+              42.31341618601128
+            ],
+            [
+              -83.03753232340912,
+              42.3115246104218
+            ],
+            [
+              -83.0374323657992,
+              42.31136658062162
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370182005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182002_area",
+                "label": "across Victoria Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370183003_area",
+                "label": "across Victoria Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184004_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04070447154795,
+              42.31272027855917
+            ],
+            [
+              -83.04231738159696,
+              42.312146180584406
+            ],
+            [
+              -83.04275569371728,
+              42.31282048501843
+            ],
+            [
+              -83.04113679426023,
+              42.31339387357325
+            ],
+            [
+              -83.04070447154795,
+              42.31272027855917
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370183001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Vera Place"
+              },
+              {
+                "to_poly_id": "block_35370185004_area",
+                "label": "across Vera Place #2"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185005_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0384448704186,
+              42.311003265650086
+            ],
+            [
+              -83.039395475689,
+              42.3106680726054
+            ],
+            [
+              -83.04070447154795,
+              42.31272027855917
+            ],
+            [
+              -83.03976567063559,
+              42.313052989819134
+            ],
+            [
+              -83.0384448704186,
+              42.311003265650086
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370183003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182005_area",
+                "label": "across Victoria Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Church Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03747417009092,
+              42.315122099305434
+            ],
+            [
+              -83.03838816208517,
+              42.31479677837554
+            ],
+            [
+              -83.03928508573206,
+              42.31616928778662
+            ],
+            [
+              -83.03832425822965,
+              42.31640948621428
+            ],
+            [
+              -83.03747417009092,
+              42.315122099305434
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370184001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184002_area",
+                "label": "across Art Alley"
+              },
+              {
+                "to_poly_id": "block_35370184003_area",
+                "label": "across Maiden Lane West #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192004_area",
+                "label": "across Pelissier Street"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03838816208517,
+              42.31479677837554
+            ],
+            [
+              -83.03826667936143,
+              42.31461208971205
+            ],
+            [
+              -83.03771768882821,
+              42.31377777772139
+            ],
+            [
+              -83.03872896715991,
+              42.31341618601128
+            ],
+            [
+              -83.03883024307817,
+              42.313573747386314
+            ],
+            [
+              -83.03968022626132,
+              42.314896151911086
+            ],
+            [
+              -83.03978150388382,
+              42.315053738067995
+            ],
+            [
+              -83.04033586832483,
+              42.31591619351248
+            ],
+            [
+              -83.04011213567881,
+              42.31597008486057
+            ],
+            [
+              -83.03928508573206,
+              42.31616928778662
+            ],
+            [
+              -83.03838816208517,
+              42.31479677837554
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370184002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182002_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184001_area",
+                "label": "across Art Alley"
+              },
+              {
+                "to_poly_id": "block_35370193004_area",
+                "label": "across Park Street West #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184003_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184004_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0372946310159,
+              42.314842269640714
+            ],
+            [
+              -83.0370869785211,
+              42.31451857866585
+            ],
+            [
+              -83.0368175553713,
+              42.314098582370036
+            ],
+            [
+              -83.03771768882821,
+              42.31377777772139
+            ],
+            [
+              -83.03826667936143,
+              42.31461208971205
+            ],
+            [
+              -83.03838816208517,
+              42.31479677837554
+            ],
+            [
+              -83.03747417009092,
+              42.315122099305434
+            ],
+            [
+              -83.0372946310159,
+              42.314842269640714
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370184003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182001_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184001_area",
+                "label": "across Maiden Lane West"
+              },
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Maiden Lane #2"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184002_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194014_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03872896715991,
+              42.31341618601128
+            ],
+            [
+              -83.03976567063559,
+              42.313052989819134
+            ],
+            [
+              -83.04143437865463,
+              42.31565118768144
+            ],
+            [
+              -83.04033586832483,
+              42.31591619351248
+            ],
+            [
+              -83.03978150388382,
+              42.315053738067995
+            ],
+            [
+              -83.03968022626132,
+              42.314896151911086
+            ],
+            [
+              -83.03883024307817,
+              42.313573747386314
+            ],
+            [
+              -83.03872896715991,
+              42.31341618601128
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370184004_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182005_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184002_area",
+                "label": "across Wyandotte Street West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192018_area",
+                "label": "across Dougall Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03976567063559,
+              42.313052989819134
+            ],
+            [
+              -83.04070447154795,
+              42.31272027855917
+            ],
+            [
+              -83.04113679426023,
+              42.31339387357325
+            ],
+            [
+              -83.04156619202028,
+              42.314062883440215
+            ],
+            [
+              -83.04241528472954,
+              42.31540938793431
+            ],
+            [
+              -83.04143437865463,
+              42.31565118768144
+            ],
+            [
+              -83.03976567063559,
+              42.313052989819134
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370184005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370183001_area",
+                "label": "across Vera Place"
+              },
+              {
+                "to_poly_id": "block_35370183003_area",
+                "label": "across Church Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184004_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185001_area",
+                "label": "across Church Street"
+              },
+              {
+                "to_poly_id": "block_35370185004_area",
+                "label": "across Church Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192010_area",
+                "label": "across Dougall Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04156619202028,
+              42.314062883440215
+            ],
+            [
+              -83.04318757904778,
+              42.31348807873497
+            ],
+            [
+              -83.0441633775525,
+              42.31498457489895
+            ],
+            [
+              -83.04241528472954,
+              42.31540938793431
+            ],
+            [
+              -83.04156619202028,
+              42.314062883440215
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370185001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185004_area",
+                "label": "across Karl Place"
+              },
+              {
+                "to_poly_id": "block_35370185005_area",
+                "label": "across Park Street West #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191016_area",
+                "label": "across Park Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04113679426023,
+              42.31339387357325
+            ],
+            [
+              -83.04275569371728,
+              42.31282048501843
+            ],
+            [
+              -83.04285748952924,
+              42.31297786712752
+            ],
+            [
+              -83.04318757904778,
+              42.31348807873497
+            ],
+            [
+              -83.04156619202028,
+              42.314062883440215
+            ],
+            [
+              -83.04113679426023,
+              42.31339387357325
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370185004_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370183001_area",
+                "label": "across Vera Place"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185001_area",
+                "label": "across Karl Place"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185005_area",
+                "label": "across Karl Place"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04231738159696,
+              42.312146180584406
+            ],
+            [
+              -83.04340828812286,
+              42.31175097017107
+            ],
+            [
+              -83.0452745855112,
+              42.31464257687676
+            ],
+            [
+              -83.04474267381754,
+              42.31483238744027
+            ],
+            [
+              -83.0441633775525,
+              42.31498457489895
+            ],
+            [
+              -83.04318757904778,
+              42.31348807873497
+            ],
+            [
+              -83.04285748952924,
+              42.31297786712752
+            ],
+            [
+              -83.04275569371728,
+              42.31282048501843
+            ],
+            [
+              -83.04231738159696,
+              42.312146180584406
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370185005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370183001_area",
+                "label": "across Wyandotte Street West"
+              },
+              {
+                "to_poly_id": "block_35370185004_area",
+                "label": "across Karl Place #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185001_area",
+                "label": "across Park Street West"
+              },
+              {
+                "to_poly_id": "block_35370191008_area",
+                "label": "across Park Street West #2"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370186003_area",
+                "label": "across Janette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04340828812286,
+              42.31175097017107
+            ],
+            [
+              -83.04448169872097,
+              42.311377782385456
+            ],
+            [
+              -83.04634339261581,
+              42.314266687197744
+            ],
+            [
+              -83.0452745855112,
+              42.31464257687676
+            ],
+            [
+              -83.04340828812286,
+              42.31175097017107
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370186003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185005_area",
+                "label": "across Janette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04387848031483,
+              42.31792719782893
+            ],
+            [
+              -83.04576787428988,
+              42.31744858390603
+            ],
+            [
+              -83.0463019703326,
+              42.31831468954329
+            ],
+            [
+              -83.04425386196083,
+              42.31879468132953
+            ],
+            [
+              -83.04387848031483,
+              42.31792719782893
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191004_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191017_area",
+                "label": "across Riverside Drive West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192019_area",
+                "label": "across Church Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04356839102832,
+              42.317225680779906
+            ],
+            [
+              -83.04533277007098,
+              42.31678977943256
+            ],
+            [
+              -83.04576787428988,
+              42.31744858390603
+            ],
+            [
+              -83.04387848031483,
+              42.31792719782893
+            ],
+            [
+              -83.04356839102832,
+              42.317225680779906
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191004_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191003_area",
+                "label": "across Church Street"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191005_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192008_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04314597239473,
+              42.31656507958084
+            ],
+            [
+              -83.0449090660603,
+              42.316137896221086
+            ],
+            [
+              -83.04533277007098,
+              42.31678977943256
+            ],
+            [
+              -83.04356839102832,
+              42.317225680779906
+            ],
+            [
+              -83.04314597239473,
+              42.31656507958084
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191004_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191016_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192009_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0441633775525,
+              42.31498457489895
+            ],
+            [
+              -83.04474267381754,
+              42.31483238744027
+            ],
+            [
+              -83.0452745855112,
+              42.31464257687676
+            ],
+            [
+              -83.04603437567219,
+              42.3158218719046
+            ],
+            [
+              -83.0449090660603,
+              42.316137896221086
+            ],
+            [
+              -83.0441633775525,
+              42.31498457489895
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191008_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185005_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191016_area",
+                "label": "across Park Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04241528472954,
+              42.31540938793431
+            ],
+            [
+              -83.0441633775525,
+              42.31498457489895
+            ],
+            [
+              -83.0449090660603,
+              42.316137896221086
+            ],
+            [
+              -83.04314597239473,
+              42.31656507958084
+            ],
+            [
+              -83.04241528472954,
+              42.31540938793431
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191016_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370185001_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191005_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191008_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192010_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.040604175469,
+              42.32010146965871
+            ],
+            [
+              -83.04030546006182,
+              42.31960040225991
+            ],
+            [
+              -83.0408287605858,
+              42.31948939187816
+            ],
+            [
+              -83.04103447597969,
+              42.31945090389223
+            ],
+            [
+              -83.04124296620708,
+              42.319421290230004
+            ],
+            [
+              -83.04181027551438,
+              42.31935570626836
+            ],
+            [
+              -83.04191437162996,
+              42.319340606161084
+            ],
+            [
+              -83.04222258209002,
+              42.31928198920206
+            ],
+            [
+              -83.04329290429563,
+              42.319033316500075
+            ],
+            [
+              -83.04377327715798,
+              42.31892169487399
+            ],
+            [
+              -83.04398995681599,
+              42.3188643920943
+            ],
+            [
+              -83.04425386196083,
+              42.31879468132953
+            ],
+            [
+              -83.0463019703326,
+              42.31831468954329
+            ],
+            [
+              -83.04699098346687,
+              42.31814020185517
+            ],
+            [
+              -83.04744627513927,
+              42.31800828666578
+            ],
+            [
+              -83.04856959281388,
+              42.31765658608138
+            ],
+            [
+              -83.04918748750043,
+              42.317484690664514
+            ],
+            [
+              -83.04930708507527,
+              42.31745567556052
+            ],
+            [
+              -83.04955937019731,
+              42.317407788663736
+            ],
+            [
+              -83.04964299846256,
+              42.31739448911214
+            ],
+            [
+              -83.04976643250554,
+              42.31745191644692
+            ],
+            [
+              -83.0500836203517,
+              42.31791380258612
+            ],
+            [
+              -83.0500431557597,
+              42.31791029304258
+            ],
+            [
+              -83.04999513822054,
+              42.31792909313488
+            ],
+            [
+              -83.04992293700992,
+              42.3179483859716
+            ],
+            [
+              -83.04983925362693,
+              42.31798598060603
+            ],
+            [
+              -83.04969464006324,
+              42.318015579438985
+            ],
+            [
+              -83.04961035372217,
+              42.3180350813197
+            ],
+            [
+              -83.04951384929768,
+              42.318054778609735
+            ],
+            [
+              -83.04942983546631,
+              42.318083298443725
+            ],
+            [
+              -83.04933393341955,
+              42.318121088087786
+            ],
+            [
+              -83.04922575419239,
+              42.318150001524614
+            ],
+            [
+              -83.04914112825101,
+              42.318160477933205
+            ],
+            [
+              -83.04906802808141,
+              42.31815278288696
+            ],
+            [
+              -83.04892344680611,
+              42.31818238389074
+            ],
+            [
+              -83.0487669345277,
+              42.31822130042508
+            ],
+            [
+              -83.0486225301488,
+              42.318259884028976
+            ],
+            [
+              -83.04852664102897,
+              42.31829759870158
+            ],
+            [
+              -83.04847874169249,
+              42.31831648587118
+            ],
+            [
+              -83.04852905310624,
+              42.318369591609134
+            ],
+            [
+              -83.04802372503936,
+              42.31850469163574
+            ],
+            [
+              -83.0480491316834,
+              42.318540285796495
+            ],
+            [
+              -83.04685663419784,
+              42.318813679591074
+            ],
+            [
+              -83.04686912458834,
+              42.31882250264866
+            ],
+            [
+              -83.04520682371496,
+              42.319203396163104
+            ],
+            [
+              -83.04519443338573,
+              42.31919458318939
+            ],
+            [
+              -83.044363428182,
+              42.31938960466405
+            ],
+            [
+              -83.04426873850285,
+              42.31946329916403
+            ],
+            [
+              -83.04377553374862,
+              42.319598197972574
+            ],
+            [
+              -83.04333033352756,
+              42.31971419527806
+            ],
+            [
+              -83.04283712346795,
+              42.319849088862775
+            ],
+            [
+              -83.04233212977475,
+              42.31999320965636
+            ],
+            [
+              -83.04206761270483,
+              42.32006990360167
+            ],
+            [
+              -83.04174242058775,
+              42.32014768764356
+            ],
+            [
+              -83.04140552760376,
+              42.320234809471
+            ],
+            [
+              -83.04112893686894,
+              42.320311811000835
+            ],
+            [
+              -83.04086383141512,
+              42.320370510788145
+            ],
+            [
+              -83.04076592961609,
+              42.32039667753253
+            ],
+            [
+              -83.040604175469,
+              42.32010146965871
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370191017_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191003_area",
+                "label": "across Riverside Drive West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192001_area",
+                "label": "across Riverside Drive West"
+              },
+              {
+                "to_poly_id": "block_35370192019_area",
+                "label": "across Riverside Drive West #2"
+              },
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Ouellette Avenue #3"
+              },
+              {
+                "to_poly_id": "block_35370304007_area",
+                "label": "across Ouellette Avenue #4"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03988967275542,
+              42.318907195702636
+            ],
+            [
+              -83.04145228262692,
+              42.31851539117242
+            ],
+            [
+              -83.04181027551438,
+              42.31935570626836
+            ],
+            [
+              -83.04124296620708,
+              42.319421290230004
+            ],
+            [
+              -83.04103447597969,
+              42.31945090389223
+            ],
+            [
+              -83.0408287605858,
+              42.31948939187816
+            ],
+            [
+              -83.04030546006182,
+              42.31960040225991
+            ],
+            [
+              -83.03988967275542,
+              42.318907195702636
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191017_area",
+                "label": "across Riverside Drive West"
+              },
+              {
+                "to_poly_id": "block_35370192019_area",
+                "label": "across Ferry Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192002_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194022_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03948457589331,
+              42.318231893137686
+            ],
+            [
+              -83.04043895697234,
+              42.31799508756363
+            ],
+            [
+              -83.04114737054655,
+              42.31782348720809
+            ],
+            [
+              -83.04145228262692,
+              42.31851539117242
+            ],
+            [
+              -83.03988967275542,
+              42.318907195702636
+            ],
+            [
+              -83.03948457589331,
+              42.318231893137686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192001_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192003_area",
+                "label": "across Chatham Street West"
+              },
+              {
+                "to_poly_id": "block_35370194018_area",
+                "label": "across Ouellette Avenue #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192005_area",
+                "label": "across WIFF Alley"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192007_area",
+                "label": "across Ferry Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03908086392912,
+              42.31757128874226
+            ],
+            [
+              -83.04002076264055,
+              42.317339082588354
+            ],
+            [
+              -83.04043895697234,
+              42.31799508756363
+            ],
+            [
+              -83.03948457589331,
+              42.318231893137686
+            ],
+            [
+              -83.03908086392912,
+              42.31757128874226
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192002_area",
+                "label": "across Chatham Street West"
+              },
+              {
+                "to_poly_id": "block_35370192005_area",
+                "label": "across Chatham Street West #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192004_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194019_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03832425822965,
+              42.31640948621428
+            ],
+            [
+              -83.03928508573206,
+              42.31616928778662
+            ],
+            [
+              -83.03937523196714,
+              42.31631265186947
+            ],
+            [
+              -83.03938455194417,
+              42.316327493352894
+            ],
+            [
+              -83.03947470343243,
+              42.31647083274821
+            ],
+            [
+              -83.04002076264055,
+              42.317339082588354
+            ],
+            [
+              -83.03908086392912,
+              42.31757128874226
+            ],
+            [
+              -83.03832425822965,
+              42.31640948621428
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192004_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184001_area",
+                "label": "across Pelissier Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192003_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370193004_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194015_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04002076264055,
+              42.317339082588354
+            ],
+            [
+              -83.04109347908222,
+              42.317074297841856
+            ],
+            [
+              -83.04151916988076,
+              42.3177310974627
+            ],
+            [
+              -83.04114737054655,
+              42.31782348720809
+            ],
+            [
+              -83.04043895697234,
+              42.31799508756363
+            ],
+            [
+              -83.04002076264055,
+              42.317339082588354
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192002_area",
+                "label": "across WIFF Alley"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192003_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192006_area",
+                "label": "across Victoria Avenue"
+              },
+              {
+                "to_poly_id": "block_35370192007_area",
+                "label": "across Victoria Avenue #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370193004_area",
+                "label": "across WIFF Alley"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04109347908222,
+              42.317074297841856
+            ],
+            [
+              -83.04218015820688,
+              42.3168033936213
+            ],
+            [
+              -83.04260776466573,
+              42.31746287713959
+            ],
+            [
+              -83.04151916988076,
+              42.3177310974627
+            ],
+            [
+              -83.04109347908222,
+              42.317074297841856
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192006_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192005_area",
+                "label": "across Victoria Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192007_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192009_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192018_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04114737054655,
+              42.31782348720809
+            ],
+            [
+              -83.04151916988076,
+              42.3177310974627
+            ],
+            [
+              -83.04260776466573,
+              42.31746287713959
+            ],
+            [
+              -83.0430256743223,
+              42.318136992891816
+            ],
+            [
+              -83.04145228262692,
+              42.31851539117242
+            ],
+            [
+              -83.04114737054655,
+              42.31782348720809
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192007_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192002_area",
+                "label": "across Ferry Street"
+              },
+              {
+                "to_poly_id": "block_35370192005_area",
+                "label": "across Victoria Avenue #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192006_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192008_area",
+                "label": "across Dougall Avenue"
+              },
+              {
+                "to_poly_id": "block_35370192019_area",
+                "label": "across Pitt Street West #2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04260776466573,
+              42.31746287713959
+            ],
+            [
+              -83.04356839102832,
+              42.317225680779906
+            ],
+            [
+              -83.04387848031483,
+              42.31792719782893
+            ],
+            [
+              -83.0430256743223,
+              42.318136992891816
+            ],
+            [
+              -83.04260776466573,
+              42.31746287713959
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192008_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191004_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192007_area",
+                "label": "across Dougall Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192009_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192019_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04218015820688,
+              42.3168033936213
+            ],
+            [
+              -83.04314597239473,
+              42.31656507958084
+            ],
+            [
+              -83.04356839102832,
+              42.317225680779906
+            ],
+            [
+              -83.04260776466573,
+              42.31746287713959
+            ],
+            [
+              -83.04218015820688,
+              42.3168033936213
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192009_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191005_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192006_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192008_area",
+                "label": "across Chatham Street West"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192010_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04153624737587,
+              42.31580855586426
+            ],
+            [
+              -83.04143437865463,
+              42.31565118768144
+            ],
+            [
+              -83.04241528472954,
+              42.31540938793431
+            ],
+            [
+              -83.04314597239473,
+              42.31656507958084
+            ],
+            [
+              -83.04218015820688,
+              42.3168033936213
+            ],
+            [
+              -83.04153624737587,
+              42.31580855586426
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192010_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184005_area",
+                "label": "across Dougall Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191016_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192009_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192018_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04033586832483,
+              42.31591619351248
+            ],
+            [
+              -83.04143437865463,
+              42.31565118768144
+            ],
+            [
+              -83.04153624737587,
+              42.31580855586426
+            ],
+            [
+              -83.04218015820688,
+              42.3168033936213
+            ],
+            [
+              -83.04109347908222,
+              42.317074297841856
+            ],
+            [
+              -83.04033586832483,
+              42.31591619351248
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192018_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184004_area",
+                "label": "across Dougall Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192006_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192010_area",
+                "label": "across University Avenue West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370193004_area",
+                "label": "across Park Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0430256743223,
+              42.318136992891816
+            ],
+            [
+              -83.04387848031483,
+              42.31792719782893
+            ],
+            [
+              -83.04425386196083,
+              42.31879468132953
+            ],
+            [
+              -83.04398995681599,
+              42.3188643920943
+            ],
+            [
+              -83.04377327715798,
+              42.31892169487399
+            ],
+            [
+              -83.04329290429563,
+              42.319033316500075
+            ],
+            [
+              -83.04222258209002,
+              42.31928198920206
+            ],
+            [
+              -83.04191437162996,
+              42.319340606161084
+            ],
+            [
+              -83.04181027551438,
+              42.31935570626836
+            ],
+            [
+              -83.04145228262692,
+              42.31851539117242
+            ],
+            [
+              -83.0430256743223,
+              42.318136992891816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370192019_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191003_area",
+                "label": "across Church Street"
+              },
+              {
+                "to_poly_id": "block_35370191017_area",
+                "label": "across Riverside Drive West #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192001_area",
+                "label": "across Ferry Street"
+              },
+              {
+                "to_poly_id": "block_35370192007_area",
+                "label": "across Pitt Street West #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192008_area",
+                "label": "across Pitt Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.04011213567881,
+              42.31597008486057
+            ],
+            [
+              -83.04033586832483,
+              42.31591619351248
+            ],
+            [
+              -83.04109347908222,
+              42.317074297841856
+            ],
+            [
+              -83.04002076264055,
+              42.317339082588354
+            ],
+            [
+              -83.03947470343243,
+              42.31647083274821
+            ],
+            [
+              -83.03938455194417,
+              42.316327493352894
+            ],
+            [
+              -83.03937523196714,
+              42.31631265186947
+            ],
+            [
+              -83.03928508573206,
+              42.31616928778662
+            ],
+            [
+              -83.04011213567881,
+              42.31597008486057
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370193004_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184002_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192004_area",
+                "label": "across Park Street West"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192005_area",
+                "label": "across WIFF Alley"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192018_area",
+                "label": "across Park Street West"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03635286072368,
+              42.3168996044408
+            ],
+            [
+              -83.03724927237148,
+              42.316672589913736
+            ],
+            [
+              -83.03803287865506,
+              42.31781270271216
+            ],
+            [
+              -83.0379699650613,
+              42.31782768575008
+            ],
+            [
+              -83.0370778505966,
+              42.31803989608602
+            ],
+            [
+              -83.03635286072368,
+              42.3168996044408
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194008_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194015_area",
+                "label": "across Freedom Way"
+              },
+              {
+                "to_poly_id": "block_35370194019_area",
+                "label": "across Goyeau Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across Park Street East"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194020_area",
+                "label": "across Park Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03594225298302,
+              42.31832244204688
+            ],
+            [
+              -83.03634756088671,
+              42.31822158619966
+            ],
+            [
+              -83.03653634852633,
+              42.31817460519601
+            ],
+            [
+              -83.0370778505966,
+              42.31803989608602
+            ],
+            [
+              -83.03751455577662,
+              42.31871438556165
+            ],
+            [
+              -83.0366362685752,
+              42.31893271182389
+            ],
+            [
+              -83.03653296627833,
+              42.3189583638501
+            ],
+            [
+              -83.03594225298302,
+              42.31832244204688
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194010_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across Goyeau Street"
+              },
+              {
+                "to_poly_id": "block_35370196005_area",
+                "label": "across University Avenue East #2"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194019_area",
+                "label": "across Goyeau Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across Goyeau Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03566227108213,
+              42.31702640053226
+            ],
+            [
+              -83.03564457812236,
+              42.31701728793925
+            ],
+            [
+              -83.03560726429203,
+              42.31697289974323
+            ],
+            [
+              -83.03540266651933,
+              42.31663569256504
+            ],
+            [
+              -83.03537016644334,
+              42.31659799839684
+            ],
+            [
+              -83.0353382499323,
+              42.316577388019866
+            ],
+            [
+              -83.03530625155594,
+              42.31656460085598
+            ],
+            [
+              -83.03530436920762,
+              42.31656450636419
+            ],
+            [
+              -83.03525724931441,
+              42.316562288805116
+            ],
+            [
+              -83.03520846747807,
+              42.316566194448185
+            ],
+            [
+              -83.03516125122698,
+              42.316576381753805
+            ],
+            [
+              -83.03481546975162,
+              42.31669579360672
+            ],
+            [
+              -83.03382116946702,
+              42.315161699236796
+            ],
+            [
+              -83.03497467434136,
+              42.314752394255684
+            ],
+            [
+              -83.03533567173157,
+              42.315319391396926
+            ],
+            [
+              -83.03635286072368,
+              42.3168996044408
+            ],
+            [
+              -83.0357563759569,
+              42.31704399149528
+            ],
+            [
+              -83.03571726042375,
+              42.317044493010926
+            ],
+            [
+              -83.03568375000147,
+              42.31703739151112
+            ],
+            [
+              -83.03566227108213,
+              42.31702640053226
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194012_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across City Hall Square"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194020_area",
+                "label": "across Detroit-Windsor Tunnel"
+              },
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Detroit-Windsor Tunnel #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195003_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206001_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03621771525,
+              42.314314513436514
+            ],
+            [
+              -83.0368175553713,
+              42.314098582370036
+            ],
+            [
+              -83.0370869785211,
+              42.31451857866585
+            ],
+            [
+              -83.0372946310159,
+              42.314842269640714
+            ],
+            [
+              -83.03674828794907,
+              42.31502686136649
+            ],
+            [
+              -83.03621771525,
+              42.314314513436514
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194014_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184003_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Maiden Lane"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206009_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03724927237148,
+              42.316672589913736
+            ],
+            [
+              -83.03832425822965,
+              42.31640948621428
+            ],
+            [
+              -83.03908086392912,
+              42.31757128874226
+            ],
+            [
+              -83.03803287865506,
+              42.31781270271216
+            ],
+            [
+              -83.03724927237148,
+              42.316672589913736
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194015_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192004_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194008_area",
+                "label": "across Freedom Way"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194019_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Park Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0342844770957,
+              42.31691238715157
+            ],
+            [
+              -83.03481546975162,
+              42.31669579360672
+            ],
+            [
+              -83.03516125122698,
+              42.316576381753805
+            ],
+            [
+              -83.03520846747807,
+              42.316566194448185
+            ],
+            [
+              -83.03525724931441,
+              42.316562288805116
+            ],
+            [
+              -83.03530436920762,
+              42.31656450636419
+            ],
+            [
+              -83.03530625155594,
+              42.31656460085598
+            ],
+            [
+              -83.0353382499323,
+              42.316577388019866
+            ],
+            [
+              -83.03537016644334,
+              42.31659799839684
+            ],
+            [
+              -83.03540266651933,
+              42.31663569256504
+            ],
+            [
+              -83.03560726429203,
+              42.31697289974323
+            ],
+            [
+              -83.03564457812236,
+              42.31701728793925
+            ],
+            [
+              -83.03566227108213,
+              42.31702640053226
+            ],
+            [
+              -83.03568375000147,
+              42.31703739151112
+            ],
+            [
+              -83.03571726042375,
+              42.317044493010926
+            ],
+            [
+              -83.0357563759569,
+              42.31704399149528
+            ],
+            [
+              -83.03635286072368,
+              42.3168996044408
+            ],
+            [
+              -83.0370778505966,
+              42.31803989608602
+            ],
+            [
+              -83.03653634852633,
+              42.31817460519601
+            ],
+            [
+              -83.03634756088671,
+              42.31822158619966
+            ],
+            [
+              -83.03594225298302,
+              42.31832244204688
+            ],
+            [
+              -83.0357084697526,
+              42.318380595545165
+            ],
+            [
+              -83.03551896843993,
+              42.318430094742126
+            ],
+            [
+              -83.03533154619967,
+              42.31848368731345
+            ],
+            [
+              -83.03525685186308,
+              42.31850049393285
+            ],
+            [
+              -83.03517935589404,
+              42.318507490904075
+            ],
+            [
+              -83.03511696608527,
+              42.31850580514607
+            ],
+            [
+              -83.03504026550074,
+              42.31849470262228
+            ],
+            [
+              -83.03469256214488,
+              42.31840729365345
+            ],
+            [
+              -83.03480515804014,
+              42.318115697289294
+            ],
+            [
+              -83.03482294325187,
+              42.31804179264363
+            ],
+            [
+              -83.03482185050589,
+              42.31797930205277
+            ],
+            [
+              -83.03481575744595,
+              42.31794678896926
+            ],
+            [
+              -83.03479826688348,
+              42.31788740757422
+            ],
+            [
+              -83.03477296449265,
+              42.317829507593046
+            ],
+            [
+              -83.03453624504459,
+              42.31733638417662
+            ],
+            [
+              -83.03444146656406,
+              42.31716470580295
+            ],
+            [
+              -83.0342844770957,
+              42.31691238715157
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194017_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194008_area",
+                "label": "across Park Street East"
+              },
+              {
+                "to_poly_id": "block_35370194010_area",
+                "label": "across Goyeau Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194012_area",
+                "label": "across City Hall Square"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195001_area",
+                "label": "across City Hall Square"
+              },
+              {
+                "to_poly_id": "block_35370195003_area",
+                "label": "across City Hall Square South #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196005_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0384216576114,
+              42.318492189018514
+            ],
+            [
+              -83.03948457589331,
+              42.318231893137686
+            ],
+            [
+              -83.03988967275542,
+              42.318907195702636
+            ],
+            [
+              -83.0388129747795,
+              42.319169067106664
+            ],
+            [
+              -83.03879306225035,
+              42.319173902871356
+            ],
+            [
+              -83.03794554744623,
+              42.31937999644802
+            ],
+            [
+              -83.03751455577662,
+              42.31871438556165
+            ],
+            [
+              -83.03840582856299,
+              42.31849606295562
+            ],
+            [
+              -83.0384216576114,
+              42.318492189018514
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194018_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192002_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194019_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194022_area",
+                "label": "across Pitt Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across Chatham Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03803287865506,
+              42.31781270271216
+            ],
+            [
+              -83.03908086392912,
+              42.31757128874226
+            ],
+            [
+              -83.03948457589331,
+              42.318231893137686
+            ],
+            [
+              -83.0384216576114,
+              42.318492189018514
+            ],
+            [
+              -83.03840582856299,
+              42.31849606295562
+            ],
+            [
+              -83.03751455577662,
+              42.31871438556165
+            ],
+            [
+              -83.0370778505966,
+              42.31803989608602
+            ],
+            [
+              -83.0379699650613,
+              42.31782768575008
+            ],
+            [
+              -83.03803287865506,
+              42.31781270271216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194019_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192003_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194008_area",
+                "label": "across Goyeau Street"
+              },
+              {
+                "to_poly_id": "block_35370194010_area",
+                "label": "across Goyeau Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194015_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194018_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03533567173157,
+              42.315319391396926
+            ],
+            [
+              -83.03615044896523,
+              42.315409254383354
+            ],
+            [
+              -83.03650355039746,
+              42.31557817853815
+            ],
+            [
+              -83.03724927237148,
+              42.316672589913736
+            ],
+            [
+              -83.03635286072368,
+              42.3168996044408
+            ],
+            [
+              -83.03533567173157,
+              42.315319391396926
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194020_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194008_area",
+                "label": "across Park Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194012_area",
+                "label": "across Detroit-Windsor Tunnel"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Detroit-Windsor Tunnel"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03533567173157,
+              42.315319391396926
+            ],
+            [
+              -83.03497467434136,
+              42.314752394255684
+            ],
+            [
+              -83.03580498154669,
+              42.31446309370097
+            ],
+            [
+              -83.03621771525,
+              42.314314513436514
+            ],
+            [
+              -83.03674828794907,
+              42.31502686136649
+            ],
+            [
+              -83.0372946310159,
+              42.314842269640714
+            ],
+            [
+              -83.03747417009092,
+              42.315122099305434
+            ],
+            [
+              -83.03832425822965,
+              42.31640948621428
+            ],
+            [
+              -83.03724927237148,
+              42.316672589913736
+            ],
+            [
+              -83.03650355039746,
+              42.31557817853815
+            ],
+            [
+              -83.03615044896523,
+              42.315409254383354
+            ],
+            [
+              -83.03533567173157,
+              42.315319391396926
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194021_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184001_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370184003_area",
+                "label": "across Maiden Lane"
+              },
+              {
+                "to_poly_id": "block_35370194014_area",
+                "label": "across Maiden Lane #2"
+              },
+              {
+                "to_poly_id": "block_35370206009_area",
+                "label": "across Dufferin Place #3"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194012_area",
+                "label": "across Detroit-Windsor Tunnel"
+              },
+              {
+                "to_poly_id": "block_35370206002_area",
+                "label": "across Wyandotte Street East #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194015_area",
+                "label": "across Park Street East"
+              },
+              {
+                "to_poly_id": "block_35370194020_area",
+                "label": "across Detroit-Windsor Tunnel #2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0388129747795,
+              42.319169067106664
+            ],
+            [
+              -83.03988967275542,
+              42.318907195702636
+            ],
+            [
+              -83.04030546006182,
+              42.31960040225991
+            ],
+            [
+              -83.03979125465563,
+              42.31971499666767
+            ],
+            [
+              -83.03977496789334,
+              42.319718596826924
+            ],
+            [
+              -83.03976603109288,
+              42.319720465760206
+            ],
+            [
+              -83.03947235094533,
+              42.31978189028969
+            ],
+            [
+              -83.03943695507671,
+              42.31978930159198
+            ],
+            [
+              -83.03921053304518,
+              42.31983664444528
+            ],
+            [
+              -83.03836396101198,
+              42.320013705315475
+            ],
+            [
+              -83.03794554744623,
+              42.31937999644802
+            ],
+            [
+              -83.03879306225035,
+              42.319173902871356
+            ],
+            [
+              -83.0388129747795,
+              42.319169067106664
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370194022_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370192001_area",
+                "label": "across Ouellette Avenue"
+              },
+              {
+                "to_poly_id": "block_35370304007_area",
+                "label": "across Riverside Drive East #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194018_area",
+                "label": "across Pitt Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196020_area",
+                "label": "across Goyeau Street"
+              },
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Riverside Drive East #2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ],
+            [
+              -83.03351725273819,
+              42.31720480098092
+            ],
+            [
+              -83.0342844770957,
+              42.31691238715157
+            ],
+            [
+              -83.03444146656406,
+              42.31716470580295
+            ],
+            [
+              -83.03453624504459,
+              42.31733638417662
+            ],
+            [
+              -83.03477296449265,
+              42.317829507593046
+            ],
+            [
+              -83.03479826688348,
+              42.31788740757422
+            ],
+            [
+              -83.03481575744595,
+              42.31794678896926
+            ],
+            [
+              -83.03482185050589,
+              42.31797930205277
+            ],
+            [
+              -83.03482294325187,
+              42.31804179264363
+            ],
+            [
+              -83.03480515804014,
+              42.318115697289294
+            ],
+            [
+              -83.03469256214488,
+              42.31840729365345
+            ],
+            [
+              -83.03442436996592,
+              42.31834399511121
+            ],
+            [
+              -83.03433475041389,
+              42.31832779976155
+            ],
+            [
+              -83.03424396939458,
+              42.31831579007816
+            ],
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370195001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across City Hall Square"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195002_area",
+                "label": "across McDougall Street"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195003_area",
+                "label": "across McDougall Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196005_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03112306567124,
+              42.316118487516356
+            ],
+            [
+              -83.03251756382917,
+              42.3156220016161
+            ],
+            [
+              -83.03351725273819,
+              42.31720480098092
+            ],
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ],
+            [
+              -83.0333247591014,
+              42.31847801210091
+            ],
+            [
+              -83.03323165721119,
+              42.31850300585215
+            ],
+            [
+              -83.03320144658852,
+              42.31851279075301
+            ],
+            [
+              -83.0330731154863,
+              42.31856052142216
+            ],
+            [
+              -83.03112306567124,
+              42.316118487516356
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370195002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195001_area",
+                "label": "across McDougall Street"
+              },
+              {
+                "to_poly_id": "block_35370195003_area",
+                "label": "across Wyandotte Street East #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196017_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370197005_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03251756382917,
+              42.3156220016161
+            ],
+            [
+              -83.03382116946702,
+              42.315161699236796
+            ],
+            [
+              -83.03481546975162,
+              42.31669579360672
+            ],
+            [
+              -83.0342844770957,
+              42.31691238715157
+            ],
+            [
+              -83.03351725273819,
+              42.31720480098092
+            ],
+            [
+              -83.03251756382917,
+              42.3156220016161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370195003_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194012_area",
+                "label": "across Wyandotte Street East"
+              },
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across City Hall Square South #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195001_area",
+                "label": "across McDougall Street"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195002_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370205002_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ],
+            [
+              -83.03424396939458,
+              42.31831579007816
+            ],
+            [
+              -83.03433475041389,
+              42.31832779976155
+            ],
+            [
+              -83.03442436996592,
+              42.31834399511121
+            ],
+            [
+              -83.03469256214488,
+              42.31840729365345
+            ],
+            [
+              -83.03504026550074,
+              42.31849470262228
+            ],
+            [
+              -83.03511696608527,
+              42.31850580514607
+            ],
+            [
+              -83.03517935589404,
+              42.318507490904075
+            ],
+            [
+              -83.03525685186308,
+              42.31850049393285
+            ],
+            [
+              -83.03533154619967,
+              42.31848368731345
+            ],
+            [
+              -83.03551896843993,
+              42.318430094742126
+            ],
+            [
+              -83.0357084697526,
+              42.318380595545165
+            ],
+            [
+              -83.03594225298302,
+              42.31832244204688
+            ],
+            [
+              -83.03653296627833,
+              42.3189583638501
+            ],
+            [
+              -83.03651064692956,
+              42.31896390646331
+            ],
+            [
+              -83.0364335423838,
+              42.31898179894185
+            ],
+            [
+              -83.03631517310095,
+              42.31900150659878
+            ],
+            [
+              -83.03623504364025,
+              42.31900969212351
+            ],
+            [
+              -83.03585404199714,
+              42.31904449676411
+            ],
+            [
+              -83.03494075581705,
+              42.31913991262107
+            ],
+            [
+              -83.0348359528732,
+              42.319154603745964
+            ],
+            [
+              -83.03470003787662,
+              42.3191853076028
+            ],
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194010_area",
+                "label": "across University Avenue East"
+              },
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across Chatham Street East #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194017_area",
+                "label": "across University Avenue East"
+              },
+              {
+                "to_poly_id": "block_35370195001_area",
+                "label": "across University Avenue East #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196017_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03470003787662,
+              42.3191853076028
+            ],
+            [
+              -83.0348359528732,
+              42.319154603745964
+            ],
+            [
+              -83.03494075581705,
+              42.31913991262107
+            ],
+            [
+              -83.03585404199714,
+              42.31904449676411
+            ],
+            [
+              -83.03623504364025,
+              42.31900969212351
+            ],
+            [
+              -83.03631517310095,
+              42.31900150659878
+            ],
+            [
+              -83.0364335423838,
+              42.31898179894185
+            ],
+            [
+              -83.03651064692956,
+              42.31896390646331
+            ],
+            [
+              -83.03653296627833,
+              42.3189583638501
+            ],
+            [
+              -83.0366362685752,
+              42.31893271182389
+            ],
+            [
+              -83.03751455577662,
+              42.31871438556165
+            ],
+            [
+              -83.03794554744623,
+              42.31937999644802
+            ],
+            [
+              -83.03729585283999,
+              42.31953688784667
+            ],
+            [
+              -83.0370462284145,
+              42.3195971555666
+            ],
+            [
+              -83.03687587574002,
+              42.31963829379353
+            ],
+            [
+              -83.03663214030527,
+              42.31969431080467
+            ],
+            [
+              -83.03625006830345,
+              42.3197773073639
+            ],
+            [
+              -83.03520174048568,
+              42.32000629578078
+            ],
+            [
+              -83.03470003787662,
+              42.3191853076028
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196006_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194010_area",
+                "label": "across Goyeau Street"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194018_area",
+                "label": "across Chatham Street East"
+              },
+              {
+                "to_poly_id": "block_35370196020_area",
+                "label": "across Goyeau Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196005_area",
+                "label": "across Chatham Street East"
+              },
+              {
+                "to_poly_id": "block_35370196018_area",
+                "label": "across McDougall Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196021_area",
+                "label": "across McDougall Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0333247591014,
+              42.31847801210091
+            ],
+            [
+              -83.03415224125425,
+              42.31830808902216
+            ],
+            [
+              -83.03470003787662,
+              42.3191853076028
+            ],
+            [
+              -83.03408253588591,
+              42.31929011200814
+            ],
+            [
+              -83.03393026831019,
+              42.31933070273086
+            ],
+            [
+              -83.03360615183813,
+              42.31944702222667
+            ],
+            [
+              -83.03342396615733,
+              42.31951241146225
+            ],
+            [
+              -83.03202443830739,
+              42.32001470701348
+            ],
+            [
+              -83.03147404980511,
+              42.31915540173058
+            ],
+            [
+              -83.03291205930472,
+              42.31862039492292
+            ],
+            [
+              -83.0330731154863,
+              42.31856052142216
+            ],
+            [
+              -83.03320144658852,
+              42.31851279075301
+            ],
+            [
+              -83.03323165721119,
+              42.31850300585215
+            ],
+            [
+              -83.0333247591014,
+              42.31847801210091
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196017_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195002_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196005_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196018_area",
+                "label": "across Chatham Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370197005_area",
+                "label": "across University Avenue East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03408253588591,
+              42.31929011200814
+            ],
+            [
+              -83.03470003787662,
+              42.3191853076028
+            ],
+            [
+              -83.03520174048568,
+              42.32000629578078
+            ],
+            [
+              -83.03558004951734,
+              42.320624506978724
+            ],
+            [
+              -83.03440323663548,
+              42.32086441595691
+            ],
+            [
+              -83.03438982577728,
+              42.32086715505577
+            ],
+            [
+              -83.03277795396316,
+              42.321195717765555
+            ],
+            [
+              -83.03247193988163,
+              42.320716117014584
+            ],
+            [
+              -83.03246583181712,
+              42.32070656856893
+            ],
+            [
+              -83.03202443830739,
+              42.32001470701348
+            ],
+            [
+              -83.03342396615733,
+              42.31951241146225
+            ],
+            [
+              -83.03360615183813,
+              42.31944702222667
+            ],
+            [
+              -83.03393026831019,
+              42.31933070273086
+            ],
+            [
+              -83.03408253588591,
+              42.31929011200814
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196018_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across McDougall Street"
+              },
+              {
+                "to_poly_id": "block_35370196021_area",
+                "label": "across McDougall Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196017_area",
+                "label": "across Chatham Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370198009_area",
+                "label": "across Chatham Street East"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Riverside Drive East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0370462284145,
+              42.3195971555666
+            ],
+            [
+              -83.03729585283999,
+              42.31953688784667
+            ],
+            [
+              -83.03794554744623,
+              42.31937999644802
+            ],
+            [
+              -83.03836396101198,
+              42.320013705315475
+            ],
+            [
+              -83.0381398514809,
+              42.320056500647866
+            ],
+            [
+              -83.03785726973112,
+              42.32011680433712
+            ],
+            [
+              -83.03769944653665,
+              42.32015050503105
+            ],
+            [
+              -83.03747036343148,
+              42.320202226647886
+            ],
+            [
+              -83.0370462284145,
+              42.3195971555666
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196020_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194022_area",
+                "label": "across Goyeau Street"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across Goyeau Street"
+              },
+              {
+                "to_poly_id": "block_35370196021_area",
+                "label": "across Riverside Drive East #2"
+              },
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Goyeau Street #3"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03687587574002,
+              42.31963829379353
+            ],
+            [
+              -83.0370462284145,
+              42.3195971555666
+            ],
+            [
+              -83.03747036343148,
+              42.320202226647886
+            ],
+            [
+              -83.03735004532888,
+              42.32022938962879
+            ],
+            [
+              -83.0363689685436,
+              42.32045461290919
+            ],
+            [
+              -83.03595084006909,
+              42.32054920671612
+            ],
+            [
+              -83.03558004951734,
+              42.320624506978724
+            ],
+            [
+              -83.03520174048568,
+              42.32000629578078
+            ],
+            [
+              -83.03625006830345,
+              42.3197773073639
+            ],
+            [
+              -83.03663214030527,
+              42.31969431080467
+            ],
+            [
+              -83.03687587574002,
+              42.31963829379353
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370196021_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196006_area",
+                "label": "across McDougall Street"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196018_area",
+                "label": "across McDougall Street"
+              },
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Riverside Drive East #2"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196020_area",
+                "label": "across Riverside Drive East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03098003480173,
+              42.3184006103574
+            ],
+            [
+              -83.03082534284566,
+              42.318159399629366
+            ],
+            [
+              -83.03039405979932,
+              42.31748689078307
+            ],
+            [
+              -83.02981254000488,
+              42.31658350312044
+            ],
+            [
+              -83.03112306567124,
+              42.316118487516356
+            ],
+            [
+              -83.0330731154863,
+              42.31856052142216
+            ],
+            [
+              -83.03291205930472,
+              42.31862039492292
+            ],
+            [
+              -83.03147404980511,
+              42.31915540173058
+            ],
+            [
+              -83.03098003480173,
+              42.3184006103574
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370197005_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195002_area",
+                "label": "across University Avenue East"
+              },
+              {
+                "to_poly_id": "block_35370196017_area",
+                "label": "across University Avenue East #2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03069924520534,
+              42.320484303351016
+            ],
+            [
+              -83.03202443830739,
+              42.32001470701348
+            ],
+            [
+              -83.03246583181712,
+              42.32070656856893
+            ],
+            [
+              -83.03247193988163,
+              42.320716117014584
+            ],
+            [
+              -83.03277795396316,
+              42.321195717765555
+            ],
+            [
+              -83.0313428568101,
+              42.32148950742669
+            ],
+            [
+              -83.03069924520534,
+              42.320484303351016
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370198009_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196018_area",
+                "label": "across Chatham Street East"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Riverside Drive East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03170448558285,
+              42.30969387159097
+            ],
+            [
+              -83.0325498704668,
+              42.3094041673413
+            ],
+            [
+              -83.03430566736627,
+              42.31213337489714
+            ],
+            [
+              -83.03347106340944,
+              42.3124297881464
+            ],
+            [
+              -83.03170448558285,
+              42.30969387159097
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370204007_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206007_area",
+                "label": "across Dufferin Place"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03193076402869,
+              42.31473000232924
+            ],
+            [
+              -83.03324426724598,
+              42.314265879580624
+            ],
+            [
+              -83.03382116946702,
+              42.315161699236796
+            ],
+            [
+              -83.03251756382917,
+              42.3156220016161
+            ],
+            [
+              -83.03193076402869,
+              42.31473000232924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370205002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370195003_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206001_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03324426724598,
+              42.314265879580624
+            ],
+            [
+              -83.03332085454612,
+              42.314238091194326
+            ],
+            [
+              -83.03336664953221,
+              42.31421778564884
+            ],
+            [
+              -83.03342176604261,
+              42.314180592927876
+            ],
+            [
+              -83.03414847518266,
+              42.31361209620865
+            ],
+            [
+              -83.03419846480581,
+              42.313566086538295
+            ],
+            [
+              -83.03497467434136,
+              42.314752394255684
+            ],
+            [
+              -83.03382116946702,
+              42.315161699236796
+            ],
+            [
+              -83.03324426724598,
+              42.314265879580624
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206001_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194012_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370205002_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206002_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206008_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03419846480581,
+              42.313566086538295
+            ],
+            [
+              -83.03423906242148,
+              42.313527790434435
+            ],
+            [
+              -83.03427897565246,
+              42.31350808321549
+            ],
+            [
+              -83.0350212567944,
+              42.31323967991772
+            ],
+            [
+              -83.03580498154669,
+              42.31446309370097
+            ],
+            [
+              -83.03497467434136,
+              42.314752394255684
+            ],
+            [
+              -83.03419846480581,
+              42.313566086538295
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206002_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Wyandotte Street East"
+              },
+              {
+                "to_poly_id": "block_35370206009_area",
+                "label": "across Dufferin Place #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206001_area",
+                "label": "across Wyandotte Street East"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206007_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03430566736627,
+              42.31213337489714
+            ],
+            [
+              -83.03533038517578,
+              42.31177427903978
+            ],
+            [
+              -83.03584717134434,
+              42.31258647887625
+            ],
+            [
+              -83.03600638036048,
+              42.312836879373116
+            ],
+            [
+              -83.03603426560313,
+              42.3128806918265
+            ],
+            [
+              -83.0350212567944,
+              42.31323967991772
+            ],
+            [
+              -83.03430566736627,
+              42.31213337489714
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206006_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182001_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206007_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206009_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03347106340944,
+              42.3124297881464
+            ],
+            [
+              -83.03430566736627,
+              42.31213337489714
+            ],
+            [
+              -83.0350212567944,
+              42.31323967991772
+            ],
+            [
+              -83.03427897565246,
+              42.31350808321549
+            ],
+            [
+              -83.03423906242148,
+              42.313527790434435
+            ],
+            [
+              -83.03419846480581,
+              42.313566086538295
+            ],
+            [
+              -83.03347106340944,
+              42.3124297881464
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206007_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370204007_area",
+                "label": "across Dufferin Place"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206002_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206006_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206008_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03233175199931,
+              42.31283978057832
+            ],
+            [
+              -83.03347106340944,
+              42.3124297881464
+            ],
+            [
+              -83.03419846480581,
+              42.313566086538295
+            ],
+            [
+              -83.03414847518266,
+              42.31361209620865
+            ],
+            [
+              -83.03342176604261,
+              42.314180592927876
+            ],
+            [
+              -83.03336664953221,
+              42.31421778564884
+            ],
+            [
+              -83.03332085454612,
+              42.314238091194326
+            ],
+            [
+              -83.03324426724598,
+              42.314265879580624
+            ],
+            [
+              -83.03233175199931,
+              42.31283978057832
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206008_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206001_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          },
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206007_area",
+                "label": "across Tuscarora Street"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.0350212567944,
+              42.31323967991772
+            ],
+            [
+              -83.03603426560313,
+              42.3128806918265
+            ],
+            [
+              -83.0368175553713,
+              42.314098582370036
+            ],
+            [
+              -83.03621771525,
+              42.314314513436514
+            ],
+            [
+              -83.03580498154669,
+              42.31446309370097
+            ],
+            [
+              -83.0350212567944,
+              42.31323967991772
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370206009_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370182001_area",
+                "label": "across Ouellette Avenue"
+              },
+              {
+                "to_poly_id": "block_35370206006_area",
+                "label": "across Tuscarora Street #2"
+              }
+            ]
+          },
+          {
+            "dir": "north",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194014_area",
+                "label": "across Wyandotte Street East"
+              },
+              {
+                "to_poly_id": "block_35370194021_area",
+                "label": "across Dufferin Place #2"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370206002_area",
+                "label": "across Dufferin Place"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.02515873106319,
+              42.32318272306549
+            ],
+            [
+              -83.02645802873212,
+              42.32272201304077
+            ],
+            [
+              -83.02722242603225,
+              42.3224684064728
+            ],
+            [
+              -83.02819745040341,
+              42.32220562874808
+            ],
+            [
+              -83.02983753413761,
+              42.32179351585117
+            ],
+            [
+              -83.0313428568101,
+              42.32148950742669
+            ],
+            [
+              -83.03277795396316,
+              42.321195717765555
+            ],
+            [
+              -83.03438982577728,
+              42.32086715505577
+            ],
+            [
+              -83.03440323663548,
+              42.32086441595691
+            ],
+            [
+              -83.03558004951734,
+              42.320624506978724
+            ],
+            [
+              -83.03595084006909,
+              42.32054920671612
+            ],
+            [
+              -83.0363689685436,
+              42.32045461290919
+            ],
+            [
+              -83.03735004532888,
+              42.32022938962879
+            ],
+            [
+              -83.03747036343148,
+              42.320202226647886
+            ],
+            [
+              -83.03769944653665,
+              42.32015050503105
+            ],
+            [
+              -83.03785726973112,
+              42.32011680433712
+            ],
+            [
+              -83.0381398514809,
+              42.320056500647866
+            ],
+            [
+              -83.03836396101198,
+              42.320013705315475
+            ],
+            [
+              -83.03921053304518,
+              42.31983664444528
+            ],
+            [
+              -83.03943695507671,
+              42.31978930159198
+            ],
+            [
+              -83.03947235094533,
+              42.31978189028969
+            ],
+            [
+              -83.03976603109288,
+              42.319720465760206
+            ],
+            [
+              -83.03999787489126,
+              42.32019115969243
+            ],
+            [
+              -83.04003741618361,
+              42.320226811897975
+            ],
+            [
+              -83.04012106363807,
+              42.320218508785345
+            ],
+            [
+              -83.040604175469,
+              42.32010146965871
+            ],
+            [
+              -83.04076592961609,
+              42.32039667753253
+            ],
+            [
+              -83.04050281141495,
+              42.32046698999645
+            ],
+            [
+              -83.04000272533945,
+              42.320385895773775
+            ],
+            [
+              -83.03970213130425,
+              42.3204723165471
+            ],
+            [
+              -83.03890743680448,
+              42.32066649672575
+            ],
+            [
+              -83.03829012062091,
+              42.320713507784475
+            ],
+            [
+              -83.03819593121106,
+              42.32080520451025
+            ],
+            [
+              -83.03805331827938,
+              42.32089779903555
+            ],
+            [
+              -83.03796992397443,
+              42.320944404404464
+            ],
+            [
+              -83.03783763070133,
+              42.32098271678238
+            ],
+            [
+              -83.03777733029486,
+              42.32099280881432
+            ],
+            [
+              -83.0377290110471,
+              42.32100270753788
+            ],
+            [
+              -83.03772130858754,
+              42.321137896213536
+            ],
+            [
+              -83.03750349895392,
+              42.321159812555734
+            ],
+            [
+              -83.03734561556865,
+              42.32115361728613
+            ],
+            [
+              -83.03723612701897,
+              42.321146496202566
+            ],
+            [
+              -83.03712671510407,
+              42.32113950883595
+            ],
+            [
+              -83.03651280839495,
+              42.32129451847743
+            ],
+            [
+              -83.03593530682548,
+              42.32144881676827
+            ],
+            [
+              -83.03544152214461,
+              42.32156560764475
+            ],
+            [
+              -83.03490009205882,
+              42.32171031870388
+            ],
+            [
+              -83.03431010130237,
+              42.32185590839276
+            ],
+            [
+              -83.03404469965116,
+              42.32190561860687
+            ],
+            [
+              -83.03367081161988,
+              42.321975302834666
+            ],
+            [
+              -83.03351459571334,
+              42.32202311529457
+            ],
+            [
+              -83.03337080630098,
+              42.32207972104964
+            ],
+            [
+              -83.03336090973485,
+              42.322151902082396
+            ],
+            [
+              -83.03311892137933,
+              42.322174221397184
+            ],
+            [
+              -83.03313189660405,
+              42.322201002345885
+            ],
+            [
+              -83.03211579899819,
+              42.322300111747374
+            ],
+            [
+              -83.03211661641332,
+              42.32232711748667
+            ],
+            [
+              -83.03087291332467,
+              42.322520207024766
+            ],
+            [
+              -83.02964500489587,
+              42.32283020877812
+            ],
+            [
+              -83.0287663086567,
+              42.323052911022295
+            ],
+            [
+              -83.02757449081734,
+              42.323353108622754
+            ],
+            [
+              -83.02675607648843,
+              42.32356573057606
+            ],
+            [
+              -83.02605778391575,
+              42.32374022129044
+            ],
+            [
+              -83.02561591570523,
+              42.323852957809216
+            ],
+            [
+              -83.02556125037327,
+              42.323772814077515
+            ],
+            [
+              -83.02539326388995,
+              42.32352655395073
+            ],
+            [
+              -83.02515873106319,
+              42.32318272306549
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370304006_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191017_area",
+                "label": "across Ouellette Avenue"
+              },
+              {
+                "to_poly_id": "block_35370194022_area",
+                "label": "across Riverside Drive East #2"
+              },
+              {
+                "to_poly_id": "block_35370196020_area",
+                "label": "across Goyeau Street #3"
+              },
+              {
+                "to_poly_id": "block_35370196021_area",
+                "label": "across Riverside Drive East #4"
+              },
+              {
+                "to_poly_id": "block_35370304007_area",
+                "label": "across Viale Udine Circle #5"
+              }
+            ]
+          },
+          {
+            "dir": "south",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370196018_area",
+                "label": "across Riverside Drive East"
+              },
+              {
+                "to_poly_id": "block_35370198009_area",
+                "label": "across Riverside Drive East #2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.03976603109288,
+              42.319720465760206
+            ],
+            [
+              -83.03977496789334,
+              42.319718596826924
+            ],
+            [
+              -83.03979125465563,
+              42.31971499666767
+            ],
+            [
+              -83.04030546006182,
+              42.31960040225991
+            ],
+            [
+              -83.040604175469,
+              42.32010146965871
+            ],
+            [
+              -83.04012106363807,
+              42.320218508785345
+            ],
+            [
+              -83.04003741618361,
+              42.320226811897975
+            ],
+            [
+              -83.03999787489126,
+              42.32019115969243
+            ],
+            [
+              -83.03976603109288,
+              42.319720465760206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "block_35370304007_area",
+        "type": "floor",
+        "short_desc": "Area",
+        "long_desc": "A city block area.",
+        "exits": [
+          {
+            "dir": "west",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370191017_area",
+                "label": "across Ouellette Avenue"
+              }
+            ]
+          },
+          {
+            "dir": "east",
+            "destinations": [
+              {
+                "to_poly_id": "block_35370194022_area",
+                "label": "across Riverside Drive East"
+              },
+              {
+                "to_poly_id": "block_35370304006_area",
+                "label": "across Viale Udine Circle #2"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

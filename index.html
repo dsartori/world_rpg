@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World RPG</title>
+    <style>
+        body {
+            font-family: monospace;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #000;
+            color: #0f0;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+        .game-container {
+            display: flex;
+            flex-direction: column;
+            height: 90vh;
+        }
+        #log {
+            flex: 1;
+            padding: 10px;
+            background-color: #111;
+            border: 1px solid #0f0;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            margin-bottom: 20px;
+        }
+        #cmd {
+            width: 100%;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 16px;
+            background-color: #111;
+            color: #0f0;
+            border: 1px solid #0f0;
+        }
+        .prompt {
+            color: #0ff;
+        }
+        .description {
+            color: #ff0;
+        }
+        #coordinates {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="coordinates">Loading coordinates...</h1>
+    <div class="game-container">
+        <div id="log"></div>
+        <input id="cmd" placeholder="Enter command (go [dir], n/s/e/w, take/drop [item], look/l, inventory, i)">
+    </div>
+
+    <!-- Import the simplified game module -->
+    <script type="module">
+        import { Game } from './game.js';
+        
+        const game = new Game();
+        game.init().catch(error => {
+            console.error('Failed to initialize game:', error);
+            document.getElementById('log').innerHTML += 'Failed to load game data. Please check that world.geojson and entities.json files exist.\n';
+        });
+    </script>
+</body>
+</html>

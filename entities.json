@@ -1,0 +1,3171 @@
+[
+  {
+    "id": "place_257405553",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0445211,
+      "lat": 42.316698
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_1722508185",
+    "type": "place",
+    "name": "Shin Shin",
+    "shortname": "shin",
+    "position": {
+      "lon": -83.0506921,
+      "lat": 42.3145472
+    },
+    "description": "Shin Shin: A restaurant specializing in chinese cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_1771820547_0",
+    "type": "item",
+    "name": "Interesting Rock",
+    "shortname": "rock",
+    "position": {
+      "lon": -83.041095,
+      "lat": 42.3128385
+    },
+    "description": "A smooth river stone worn by water.",
+    "weight": 0.7,
+    "value": 31,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Interesting Rock might be useful somewhere."
+        }
+      ]
+    },
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_7357389909",
+        "description": "This Interesting Rock should be delivered to Cairn to Pipe Major J. Copeland.",
+        "reward": "You've earned some local reputation for your reliable service."
+      },
+      {
+        "type": "combination",
+        "component": "item_440927334_0",
+        "result_location": "place_6770764698",
+        "description": "These items seem like they belong together. What could you make?",
+        "reward": "The combination worked perfectly, revealing a hidden item at Public Restroom!"
+      }
+    ]
+  },
+  {
+    "id": "place_2723703592",
+    "type": "place",
+    "name": "The Windsor Beer Exchange",
+    "shortname": "exchange",
+    "position": {
+      "lon": -83.0445282,
+      "lat": 42.3161236
+    },
+    "description": "A place that catches your attention. Someone might be expecting a delivery here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_3090114164",
+    "type": "place",
+    "name": "Adventure Bay",
+    "shortname": "bay",
+    "position": {
+      "lon": -83.0445868,
+      "lat": 42.3173444
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_3090114265",
+    "type": "place",
+    "name": "Capitol Theatre",
+    "shortname": "theatre",
+    "position": {
+      "lon": -83.0402307,
+      "lat": 42.317127
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_4510490159",
+    "type": "place",
+    "name": "Knights of Columbus Peace Monument",
+    "shortname": "monument",
+    "position": {
+      "lon": -83.0439152,
+      "lat": 42.3193991
+    },
+    "description": "Knights of Columbus Peace Monument: A solemn monument commemorating important events from the city's past.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_4510490904",
+    "type": "place",
+    "name": "Ancient Jesuit Pear Trees",
+    "shortname": "trees",
+    "position": {
+      "lon": -83.0439495,
+      "lat": 42.3192305
+    },
+    "description": "Ancient Jesuit Pear Trees: A touching memorial plaque with names etched in weathered bronze.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_4919962685",
+    "type": "place",
+    "name": "Bistro at the River",
+    "shortname": "river",
+    "position": {
+      "lon": -83.0407403,
+      "lat": 42.3197877
+    },
+    "description": "Bistro at the River: A restaurant specializing in canadian cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_6770764698",
+    "type": "place",
+    "name": "Public Restroom",
+    "shortname": "restroom",
+    "position": {
+      "lon": -83.0410721,
+      "lat": 42.3197143
+    },
+    "description": "A public restroom facility, clean and well-maintained.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "npc_7316747584",
+    "type": "npc",
+    "name": "Berkshire Care Centre",
+    "shortname": "centre",
+    "position": {
+      "lon": -83.0416011,
+      "lat": 42.316361
+    },
+    "description": "A npc that catches your attention.",
+    "quest_metadata": {
+      "rarity": "rare",
+      "category": "general",
+      "interactions": []
+    },
+    "quest_hooks": [
+      {
+        "type": "retrieval",
+        "item_requested": "item_787820301_0",
+        "description": "The Berkshire Care Centre seems to be searching for a Stick.",
+        "reward": "Your kindness is rewarded with both gratitude and a small gift."
+      },
+      {
+        "type": "retrieval",
+        "item_requested": "item_9716735370_0",
+        "description": "The Berkshire Care Centre seems to be searching for a Stick.",
+        "reward": "Your kindness is rewarded with both gratitude and a small gift."
+      },
+      {
+        "type": "retrieval",
+        "item_requested": "item_10964465650_0",
+        "description": "You overhear the Berkshire Care Centre muttering about needing a Interesting Rock.",
+        "reward": "The NPC shares valuable information as thanks."
+      },
+      {
+        "type": "escort",
+        "destination": "place_609792842",
+        "description": "The Berkshire Care Centre asks for help getting to Centennial Park safely.",
+        "reward": "You've earned the NPC's lasting gratitude and friendship."
+      },
+      {
+        "type": "escort",
+        "destination": "place_11796084304",
+        "description": "A Berkshire Care Centre approaches, requesting an escort to Bike Rack.",
+        "reward": "The NPC pays you well for your protection services."
+      }
+    ]
+  },
+  {
+    "id": "place_7357389412",
+    "type": "place",
+    "name": "Ribbon of Friendship",
+    "shortname": "friendship",
+    "position": {
+      "lon": -83.0449643,
+      "lat": 42.3179468
+    },
+    "description": "Ribbon of Friendship: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389839",
+    "type": "place",
+    "name": "Claim Post",
+    "shortname": "post",
+    "position": {
+      "lon": -83.0528896,
+      "lat": 42.3172811
+    },
+    "description": "Claim Post: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Claim Post would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_7357389840",
+    "type": "place",
+    "name": "Inukshuk",
+    "shortname": "inukshuk",
+    "position": {
+      "lon": -83.0531363,
+      "lat": 42.3173625
+    },
+    "description": "Inukshuk: A striking piece of public art that makes you stop and think about its meaning. Someone might be expecting a delivery here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389845",
+    "type": "place",
+    "name": "Obelisk",
+    "shortname": "obelisk",
+    "position": {
+      "lon": -83.0517856,
+      "lat": 42.3175757
+    },
+    "description": "Obelisk: A striking piece of public art that makes you stop and think about its meaning. This place has been waiting for a specific shipment.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389846",
+    "type": "place",
+    "name": "Cordella",
+    "shortname": "cordella",
+    "position": {
+      "lon": -83.0514202,
+      "lat": 42.3176927
+    },
+    "description": "Cordella: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Cordella."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_7357389847",
+    "type": "place",
+    "name": "Consophia",
+    "shortname": "consophia",
+    "position": {
+      "lon": -83.0464994,
+      "lat": 42.3186893
+    },
+    "description": "Consophia: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Consophia."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_7357389905",
+    "type": "place",
+    "name": "Navy and Merchant Navy Memorial",
+    "shortname": "memorial",
+    "position": {
+      "lon": -83.0422999,
+      "lat": 42.3198467
+    },
+    "description": "Navy and Merchant Navy Memorial: A solemn monument commemorating important events from the city's past.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389906",
+    "type": "place",
+    "name": "Service Personnel Monument",
+    "shortname": "monument",
+    "position": {
+      "lon": -83.0432494,
+      "lat": 42.3195195
+    },
+    "description": "Service Personnel Monument: A solemn monument commemorating important events from the city's past.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389907",
+    "type": "place",
+    "name": "Dieppe Red Beach Memorial",
+    "shortname": "memorial",
+    "position": {
+      "lon": -83.0432219,
+      "lat": 42.3194426
+    },
+    "description": "Dieppe Red Beach Memorial: A solemn monument commemorating important events from the city's past.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389909",
+    "type": "place",
+    "name": "Cairn to Pipe Major J. Copeland",
+    "shortname": "copeland",
+    "position": {
+      "lon": -83.043124,
+      "lat": 42.3193747
+    },
+    "description": "Cairn to Pipe Major J. Copeland: A solemn monument commemorating important events from the city's past. Someone might be expecting a delivery here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "historical",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_7357389913",
+    "type": "place",
+    "name": "Three Fates",
+    "shortname": "fates",
+    "position": {
+      "lon": -83.0454207,
+      "lat": 42.3183613
+    },
+    "description": "Three Fates: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_9120994952_0",
+    "type": "item",
+    "name": "Apple",
+    "shortname": "apple",
+    "position": {
+      "lon": -83.0402569,
+      "lat": 42.3174129
+    },
+    "description": "A tart Granny Smith apple for baking.",
+    "weight": 0.6,
+    "value": 57,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_9445261517_0",
+    "type": "item",
+    "name": "Novel",
+    "shortname": "novel",
+    "position": {
+      "lon": -83.0428392,
+      "lat": 42.3172443
+    },
+    "description": "An entertaining novel to read in your spare time.",
+    "weight": 0.2,
+    "value": 86,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "commercial",
+      "interactions": [
+        {
+          "type": "consume",
+          "description": "This Novel looks edible."
+        }
+      ]
+    },
+    "quest_hooks": [
+      {
+        "type": "combination",
+        "component": "item_10964465645_0",
+        "result_location": "place_771416898",
+        "description": "A strange feeling tells you Novel and Interesting Rock should be combined.",
+        "reward": "The items fuse together, unlocking a secret at Mysterious Object!"
+      }
+    ]
+  },
+  {
+    "id": "item_9716735370_0",
+    "type": "item",
+    "name": "Stick",
+    "shortname": "stick",
+    "position": {
+      "lon": -83.0511347,
+      "lat": 42.3143402
+    },
+    "description": "A stick you found.",
+    "weight": 1.1,
+    "value": 43,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_9716735370_1",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.0511347,
+          "lat": 42.3143402
+        },
+        "description": "A maple leaf with distinctive shape.",
+        "weight": 1.3,
+        "value": 77,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Leaf might be useful somewhere."
+            },
+            {
+              "type": "equip",
+              "description": "This Leaf could be worn or wielded."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_9716735370_2",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.0511347,
+          "lat": 42.3143402
+        },
+        "description": "An interesting rock with unique markings.",
+        "weight": 1.6,
+        "value": 17,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "consume",
+              "description": "This Interesting Rock looks edible."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "container_9716735371",
+    "type": "container",
+    "name": "Recycling Bin",
+    "shortname": "bin",
+    "position": {
+      "lon": -83.0524376,
+      "lat": 42.313942
+    },
+    "description": "A clearly labeled recycling bin for responsible waste disposal. It looks like it needs a specific key to open.",
+    "state": {
+      "isLocked": true,
+      "isOpen": false
+    },
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "unlock_required",
+          "description": "The Recycling Bin appears to be locked."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_9793552351",
+    "type": "place",
+    "name": "Mary Ann Shadd Cary",
+    "shortname": "cary",
+    "position": {
+      "lon": -83.0413559,
+      "lat": 42.3179081
+    },
+    "description": "Mary Ann Shadd Cary: A striking piece of public art that makes you stop and think about its meaning.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_9793573195",
+    "type": "place",
+    "name": "The California Sushi",
+    "shortname": "sushi",
+    "position": {
+      "lon": -83.0404486,
+      "lat": 42.3173605
+    },
+    "description": "The California Sushi: A restaurant specializing in sushi cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_9806361378",
+    "type": "place",
+    "name": "Syd's Sandwich Co",
+    "shortname": "co",
+    "position": {
+      "lon": -83.0396258,
+      "lat": 42.3162563
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_10958212938",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0450844,
+      "lat": 42.3191124
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_10964456674",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0409322,
+      "lat": 42.311351
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_10964456676",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0403192,
+      "lat": 42.3116229
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Park Bench."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_10964456677",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0405565,
+      "lat": 42.3116468
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_10964465645_0",
+    "type": "item",
+    "name": "Interesting Rock",
+    "shortname": "rock",
+    "position": {
+      "lon": -83.040892,
+      "lat": 42.3111284
+    },
+    "description": "A geode with crystal formations inside.",
+    "weight": 1.2,
+    "value": 92,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_10964465645_1",
+        "type": "item",
+        "name": "Stick",
+        "shortname": "stick",
+        "position": {
+          "lon": -83.040892,
+          "lat": 42.3111284
+        },
+        "description": "A stick you found.",
+        "weight": 1.6,
+        "value": 84,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Stick might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_10964465645_2",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.040892,
+          "lat": 42.3111284
+        },
+        "description": "An autumn leaf with vibrant red hues.",
+        "weight": 0.2,
+        "value": 63,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "item_10964465646_0",
+    "type": "item",
+    "name": "Stick",
+    "shortname": "stick",
+    "position": {
+      "lon": -83.040885,
+      "lat": 42.3111171
+    },
+    "description": "A stick you found.",
+    "weight": 1.9,
+    "value": 60,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_787833803",
+        "description": "This Stick should be delivered to WinCity Hakka;Wincity Hakka.",
+        "reward": "The satisfaction of helping someone in need."
+      },
+      {
+        "type": "combination",
+        "component": "item_11951799493_0",
+        "result_location": "place_787833926",
+        "description": "A strange feeling tells you Stick and Soda should be combined.",
+        "reward": "Your ingenuity paid off as a new discovery appears at Rise N' Shine Diner!"
+      }
+    ]
+  },
+  {
+    "id": "item_10964465649_0",
+    "type": "item",
+    "name": "Leaf",
+    "shortname": "leaf",
+    "position": {
+      "lon": -83.0406792,
+      "lat": 42.3116631
+    },
+    "description": "A colorful leaf from a tree.",
+    "weight": 0.5,
+    "value": 96,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_10964465649_1",
+        "type": "item",
+        "name": "Stick",
+        "shortname": "stick",
+        "position": {
+          "lon": -83.0406792,
+          "lat": 42.3116631
+        },
+        "description": "A stick you found.",
+        "weight": 0.6,
+        "value": 97,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "consume",
+              "description": "This Stick looks edible."
+            },
+            {
+              "type": "equip",
+              "description": "This Stick could be worn or wielded."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_10964465649_2",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.0406792,
+          "lat": 42.3116631
+        },
+        "description": "A smooth river stone worn by water.",
+        "weight": 1.3,
+        "value": 68,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Interesting Rock might be useful somewhere."
+            }
+          ]
+        }
+      }
+    ],
+    "interactions": [
+      {
+        "target": "container_9716735371",
+        "result": {
+          "type": "unlock",
+          "message": "You use the Leaf to unlock the Recycling Bin.",
+          "reward": "You found treasure inside the Recycling Bin!"
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "combination",
+        "component": "item_672180368_0",
+        "result_location": "place_787820286",
+        "description": "These items seem like they belong together. What could you make?",
+        "reward": "The combination worked perfectly, revealing a hidden item at Love of Pho!"
+      }
+    ]
+  },
+  {
+    "id": "item_10964465650_0",
+    "type": "item",
+    "name": "Interesting Rock",
+    "shortname": "rock",
+    "position": {
+      "lon": -83.040669,
+      "lat": 42.3116549
+    },
+    "description": "A fossil-bearing rock from ancient times.",
+    "weight": 0.9,
+    "value": 11,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_10964465650_1",
+        "type": "item",
+        "name": "Coin",
+        "shortname": "coin",
+        "position": {
+          "lon": -83.040669,
+          "lat": 42.3116549
+        },
+        "description": "A coin you found.",
+        "weight": 0.7,
+        "value": 43,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      },
+      {
+        "id": "item_10964465650_2",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.040669,
+          "lat": 42.3116549
+        },
+        "description": "A maple leaf with distinctive shape.",
+        "weight": 1.1,
+        "value": 26,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "consume",
+              "description": "This Leaf looks edible."
+            }
+          ]
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_7357389845",
+        "description": "This Interesting Rock should be delivered to Obelisk.",
+        "reward": "You've earned some local reputation for your reliable service."
+      }
+    ]
+  },
+  {
+    "id": "place_10998472218",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.04048,
+      "lat": 42.3130101
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Bike Rack."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11144616927",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0483092,
+      "lat": 42.3183503
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Bike Rack."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11368873885",
+    "type": "place",
+    "name": "Sushi Restaurant",
+    "shortname": "restaurant",
+    "position": {
+      "lon": -83.0410411,
+      "lat": 42.3164411
+    },
+    "description": "A restaurant specializing in sushi cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_11667062706",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.044103,
+      "lat": 42.3179627
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Bike Rack."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11796084304",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0416177,
+      "lat": 42.3179662
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Bike Rack."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11796084305",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0404364,
+      "lat": 42.3178676
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Park Bench."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11796096612",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0395055,
+      "lat": 42.3164051
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_11796096614",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0394765,
+      "lat": 42.3163594
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Park Bench."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_11796096615",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0394269,
+      "lat": 42.3162811
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_11951771837_0",
+    "type": "item",
+    "name": "Leaf",
+    "shortname": "leaf",
+    "position": {
+      "lon": -83.0457455,
+      "lat": 42.3190605
+    },
+    "description": "A maple leaf with distinctive shape.",
+    "weight": 0.6,
+    "value": 9,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "emergency",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_11951771837_1",
+        "type": "item",
+        "name": "Stick",
+        "shortname": "stick",
+        "position": {
+          "lon": -83.0457455,
+          "lat": 42.3190605
+        },
+        "description": "A stick you found.",
+        "weight": 0.5,
+        "value": 20,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "emergency",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Stick might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_11951771837_2",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.0457455,
+          "lat": 42.3190605
+        },
+        "description": "A fossil-bearing rock from ancient times.",
+        "weight": 1.9,
+        "value": 28,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "emergency",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Interesting Rock might be useful somewhere."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "place_11951788281",
+    "type": "place",
+    "name": "Public Restroom",
+    "shortname": "restroom",
+    "position": {
+      "lon": -83.048134,
+      "lat": 42.3183646
+    },
+    "description": "A public restroom facility, clean and well-maintained.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Public Restroom."
+        },
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Public Restroom."
+        }
+      ]
+    }
+  },
+  {
+    "id": "item_11951792525_0",
+    "type": "item",
+    "name": "Leaf",
+    "shortname": "leaf",
+    "position": {
+      "lon": -83.0429051,
+      "lat": 42.3198299
+    },
+    "description": "A palm frond from tropical vegetation.",
+    "weight": 1.4,
+    "value": 86,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "emergency",
+      "interactions": []
+    },
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_506480488",
+        "description": "This Leaf should be delivered to Tim Hortons.",
+        "reward": "The recipient seems genuinely grateful for your help."
+      }
+    ]
+  },
+  {
+    "id": "item_11951799493_0",
+    "type": "item",
+    "name": "Soda",
+    "shortname": "soda",
+    "position": {
+      "lon": -83.0411044,
+      "lat": 42.3197986
+    },
+    "description": "A classic soda with a nostalgic label.",
+    "weight": 0.5,
+    "value": 21,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Soda might be useful somewhere."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_11951799493_1",
+        "type": "item",
+        "name": "Candy",
+        "shortname": "candy",
+        "position": {
+          "lon": -83.0411044,
+          "lat": 42.3197986
+        },
+        "description": "A candy you found.",
+        "weight": 2.0,
+        "value": 9,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Candy might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_11951799493_2",
+        "type": "item",
+        "name": "Snack Bar",
+        "shortname": "bar",
+        "position": {
+          "lon": -83.0411044,
+          "lat": 42.3197986
+        },
+        "description": "A granola bar with oats and honey.",
+        "weight": 0.6,
+        "value": 13,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "place_11975303798",
+    "type": "place",
+    "name": "Windsor Station A Canada Post",
+    "shortname": "post",
+    "position": {
+      "lon": -83.0408309,
+      "lat": 42.3172587
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_12273490601",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0516531,
+      "lat": 42.3173797
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Park Bench."
+        },
+        {
+          "type": "hide",
+          "description": "This Park Bench would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_12273490612",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0473126,
+      "lat": 42.3186433
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Park Bench."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_13051081284",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0487023,
+      "lat": 42.3181299
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "container_13051081286",
+    "type": "container",
+    "name": "Recycling Bin",
+    "shortname": "bin",
+    "position": {
+      "lon": -83.0481501,
+      "lat": 42.3181243
+    },
+    "description": "A clearly labeled recycling bin for responsible waste disposal.",
+    "state": {
+      "isLocked": false,
+      "isOpen": false
+    },
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_13051112615",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0492203,
+      "lat": 42.3179606
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_13051117927",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.046435,
+      "lat": 42.3188571
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "container_13051118278",
+    "type": "container",
+    "name": "Recycling Bin",
+    "shortname": "bin",
+    "position": {
+      "lon": -83.0485483,
+      "lat": 42.3177583
+    },
+    "description": "A clearly labeled recycling bin for responsible waste disposal.",
+    "state": {
+      "isLocked": false,
+      "isOpen": false
+    },
+    "quest_metadata": {
+      "rarity": "uncommon",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_13051118280",
+    "type": "place",
+    "name": "Children's Playground",
+    "shortname": "playground",
+    "position": {
+      "lon": -83.0448859,
+      "lat": 42.3191066
+    },
+    "description": "A children's playground with swings, slides, and climbing structures.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Children's Playground."
+        }
+      ]
+    }
+  },
+  {
+    "id": "item_13051118850_0",
+    "type": "item",
+    "name": "Stick",
+    "shortname": "stick",
+    "position": {
+      "lon": -83.0464813,
+      "lat": 42.3188902
+    },
+    "description": "A stick you found.",
+    "weight": 1.0,
+    "value": 83,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "emergency",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Stick might be useful somewhere."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_13051118850_1",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.0464813,
+          "lat": 42.3188902
+        },
+        "description": "A colorful leaf from a tree.",
+        "weight": 1.7,
+        "value": 13,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "emergency",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Leaf might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_13051118850_2",
+        "type": "item",
+        "name": "Coin",
+        "shortname": "coin",
+        "position": {
+          "lon": -83.0464813,
+          "lat": 42.3188902
+        },
+        "description": "A coin you found.",
+        "weight": 0.4,
+        "value": 27,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "emergency",
+          "interactions": []
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_7357389840",
+        "description": "This Stick should be delivered to Inukshuk.",
+        "reward": "The recipient seems genuinely grateful for your help."
+      },
+      {
+        "type": "delivery",
+        "destination": "place_23764621",
+        "description": "This Stick should be delivered to Mysterious Object.",
+        "reward": "A small payment and a promise of future work."
+      }
+    ]
+  },
+  {
+    "id": "place_13051124717",
+    "type": "place",
+    "name": "Bike Rack",
+    "shortname": "rack",
+    "position": {
+      "lon": -83.0500432,
+      "lat": 42.3176951
+    },
+    "description": "Rows of metal bike racks, some occupied by well-used bicycles.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_13051124718",
+    "type": "place",
+    "name": "Park Bench",
+    "shortname": "bench",
+    "position": {
+      "lon": -83.0500129,
+      "lat": 42.3177074
+    },
+    "description": "A weathered wooden bench, perfect for people-watching or taking a quick rest.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Park Bench."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_23764621",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0480953,
+      "lat": 42.3162292
+    },
+    "description": "A place that catches your attention. You recall hearing about a delivery needed here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_23764625",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0457269,
+      "lat": 42.316349
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_160955649",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0374031,
+      "lat": 42.2970508
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_281740696",
+    "type": "place",
+    "name": "Bruce Avenue Park Community Garden",
+    "shortname": "garden",
+    "position": {
+      "lon": -83.040356,
+      "lat": 42.3115486
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_304470318",
+    "type": "place",
+    "name": "Bruce Park",
+    "shortname": "park",
+    "position": {
+      "lon": -83.0406459,
+      "lat": 42.3114266
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Bruce Park."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_434278322",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0498063,
+      "lat": 42.3163129
+    },
+    "description": "A place that catches your attention. You recall hearing about a delivery needed here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_440927334_0",
+    "type": "item",
+    "name": "Coin",
+    "shortname": "coin",
+    "position": {
+      "lon": -83.0537796,
+      "lat": 42.3130102
+    },
+    "description": "A coin you found.",
+    "weight": 1.7,
+    "value": 75,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_440927334_1",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.0537796,
+          "lat": 42.3130102
+        },
+        "description": "A geode with crystal formations inside.",
+        "weight": 0.5,
+        "value": 83,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "combination",
+        "component": "item_10964465646_0",
+        "result_location": "container_9716735371",
+        "description": "This Coin might combine with Stick to create something new.",
+        "reward": "You successfully combined the items and created something new at Recycling Bin!"
+      }
+    ]
+  },
+  {
+    "id": "place_484366818",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0424674,
+      "lat": 42.3178748
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_506480135",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0410442,
+      "lat": 42.3175949
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_506480488",
+    "type": "place",
+    "name": "Tim Hortons",
+    "shortname": "hortons",
+    "position": {
+      "lon": -83.0450042,
+      "lat": 42.3158924
+    },
+    "description": "Tim Hortons: A restaurant specializing in coffee_shop cuisine, with a menu featuring local flavors. This place has been waiting for a specific shipment.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Tim Hortons."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_506480896",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0446272,
+      "lat": 42.3108577
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        },
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "item_506482044_0",
+    "type": "item",
+    "name": "Interesting Rock",
+    "shortname": "rock",
+    "position": {
+      "lon": -83.043509,
+      "lat": 42.3166443
+    },
+    "description": "An interesting rock with unique markings.",
+    "weight": 1.0,
+    "value": 16,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    },
+    "hidden_items": [
+      {
+        "id": "item_506482044_1",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.043509,
+          "lat": 42.3166443
+        },
+        "description": "A maple leaf with distinctive shape.",
+        "weight": 1.4,
+        "value": 26,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Leaf might be useful somewhere."
+            },
+            {
+              "type": "examine",
+              "description": "There might be more to this Leaf than meets the eye."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_506482044_2",
+        "type": "item",
+        "name": "Stick",
+        "shortname": "stick",
+        "position": {
+          "lon": -83.043509,
+          "lat": 42.3166443
+        },
+        "description": "A stick you found.",
+        "weight": 1.6,
+        "value": 85,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "place_506482045",
+    "type": "place",
+    "name": "Sir Cedric's Fish & Chips Downtown",
+    "shortname": "downtown",
+    "position": {
+      "lon": -83.0443635,
+      "lat": 42.3165695
+    },
+    "description": "Sir Cedric's Fish & Chips Downtown: A restaurant specializing in fish_and_chips cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_609792842",
+    "type": "place",
+    "name": "Centennial Park",
+    "shortname": "park",
+    "position": {
+      "lon": -83.0547155,
+      "lat": 42.3160592
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": [
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Centennial Park."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_609792843",
+    "type": "place",
+    "name": "Dieppe Gardens",
+    "shortname": "gardens",
+    "position": {
+      "lon": -83.0426835,
+      "lat": 42.3195614
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_646131075",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0429141,
+      "lat": 42.317013
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Mysterious Object would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_672180366",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0443209,
+      "lat": 42.3180339
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_672180368_0",
+    "type": "item",
+    "name": "Sandwich",
+    "shortname": "sandwich",
+    "position": {
+      "lon": -83.044583,
+      "lat": 42.3163888
+    },
+    "description": "A wrapped sandwich that looks surprisingly appetizing.",
+    "weight": 1.0,
+    "value": 36,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Sandwich might be useful somewhere."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_672180368_1",
+        "type": "item",
+        "name": "Bag Of Chips",
+        "shortname": "chips",
+        "position": {
+          "lon": -83.044583,
+          "lat": 42.3163888
+        },
+        "description": "A partially eaten bag of chips with crumbs inside.",
+        "weight": 0.5,
+        "value": 87,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Bag Of Chips might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_672180368_2",
+        "type": "item",
+        "name": "Energy Drink",
+        "shortname": "drink",
+        "position": {
+          "lon": -83.044583,
+          "lat": 42.3163888
+        },
+        "description": "An energy drink with an expired date, but probably still good.",
+        "weight": 1.6,
+        "value": 11,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      },
+      {
+        "id": "item_672180368_3",
+        "type": "item",
+        "name": "Pack Of Cigarettes",
+        "shortname": "cigarettes",
+        "position": {
+          "lon": -83.044583,
+          "lat": 42.3163888
+        },
+        "description": "A crumpled pack of cigarettes, slightly bent.",
+        "weight": 1.7,
+        "value": 45,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Pack Of Cigarettes might be useful somewhere."
+            }
+          ]
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_434278322",
+        "description": "This Sandwich should be delivered to Mysterious Object.",
+        "reward": "A sense of accomplishment and maybe a tip!"
+      }
+    ]
+  },
+  {
+    "id": "place_672180369",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0441152,
+      "lat": 42.3165621
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Mysterious Object would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_672180380",
+    "type": "place",
+    "name": "TownePlace Suites",
+    "shortname": "suites",
+    "position": {
+      "lon": -83.0421254,
+      "lat": 42.317217
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "tourist",
+      "interactions": []
+    }
+  },
+  {
+    "id": "npc_672180382",
+    "type": "npc",
+    "name": "University of Windsor",
+    "shortname": "windsor",
+    "position": {
+      "lon": -83.0418791,
+      "lat": 42.3182221
+    },
+    "description": "University of Windsor: An educational institution where students learn and grow.",
+    "quest_metadata": {
+      "rarity": "rare",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_721980386",
+    "type": "place",
+    "name": "Bubi's Awesome Eats",
+    "shortname": "eats",
+    "position": {
+      "lon": -83.0463954,
+      "lat": 42.3159348
+    },
+    "description": "Bubi's Awesome Eats: A restaurant specializing in burger cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "npc_751678609",
+    "type": "npc",
+    "name": "Immaculate Conception Catholic School",
+    "shortname": "school",
+    "position": {
+      "lon": -83.0402805,
+      "lat": 42.3148118
+    },
+    "description": "Immaculate Conception Catholic School: An educational institution where students learn and grow.",
+    "quest_metadata": {
+      "rarity": "rare",
+      "category": "general",
+      "interactions": []
+    },
+    "quest_hooks": [
+      {
+        "type": "retrieval",
+        "item_requested": "item_10964465645_0",
+        "description": "The Immaculate Conception Catholic School is looking for a Interesting Rock.",
+        "reward": "The NPC shares valuable information as thanks."
+      }
+    ]
+  },
+  {
+    "id": "place_771416897",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0409093,
+      "lat": 42.3161427
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Mysterious Object would be a good hiding spot."
+        },
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_771416898",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0411567,
+      "lat": 42.316566
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        },
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_771416900",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.042829,
+      "lat": 42.3143939
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_771416901",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0424395,
+      "lat": 42.314782
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_771416903",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0419876,
+      "lat": 42.3158996
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_772035198",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0396073,
+      "lat": 42.3140913
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_787820286",
+    "type": "place",
+    "name": "Love of Pho",
+    "shortname": "pho",
+    "position": {
+      "lon": -83.0430735,
+      "lat": 42.312074
+    },
+    "description": "Love of Pho: A restaurant specializing in vietnamese cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_787820301_0",
+    "type": "item",
+    "name": "Stick",
+    "shortname": "stick",
+    "position": {
+      "lon": -83.043033,
+      "lat": 42.3117211
+    },
+    "description": "A stick you found.",
+    "weight": 1.3,
+    "value": 68,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Stick might be useful somewhere."
+        },
+        {
+          "type": "consume",
+          "description": "This Stick looks edible."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_787820301_1",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.043033,
+          "lat": 42.3117211
+        },
+        "description": "A maple leaf with distinctive shape.",
+        "weight": 1.8,
+        "value": 44,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      },
+      {
+        "id": "item_787820301_2",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.043033,
+          "lat": 42.3117211
+        },
+        "description": "A geode with crystal formations inside.",
+        "weight": 1.5,
+        "value": 28,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "npc_787821068",
+    "type": "npc",
+    "name": "Regency Park Long Term Care Home",
+    "shortname": "home",
+    "position": {
+      "lon": -83.0392992,
+      "lat": 42.3136285
+    },
+    "description": "A npc that catches your attention.",
+    "quest_metadata": {
+      "rarity": "rare",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_787827827_0",
+    "type": "item",
+    "name": "Soda",
+    "shortname": "soda",
+    "position": {
+      "lon": -83.0419637,
+      "lat": 42.3153907
+    },
+    "description": "A cold soda to quench your thirst.",
+    "weight": 0.8,
+    "value": 98,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "consume",
+          "description": "This Soda looks edible."
+        }
+      ]
+    },
+    "quest_hooks": [
+      {
+        "type": "combination",
+        "component": "item_10964465649_0",
+        "result_location": "place_7357389906",
+        "description": "This Soda might combine with Leaf to create something new.",
+        "reward": "Your ingenuity paid off as a new discovery appears at Service Personnel Monument!"
+      }
+    ]
+  },
+  {
+    "id": "item_787833726_0",
+    "type": "item",
+    "name": "Energy Drink",
+    "shortname": "drink",
+    "position": {
+      "lon": -83.0501921,
+      "lat": 42.3147764
+    },
+    "description": "An energy drink with an expired date, but probably still good.",
+    "weight": 0.8,
+    "value": 13,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Energy Drink might be useful somewhere."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_787833726_1",
+        "type": "item",
+        "name": "Soda",
+        "shortname": "soda",
+        "position": {
+          "lon": -83.0501921,
+          "lat": 42.3147764
+        },
+        "description": "A classic soda with a nostalgic label.",
+        "weight": 0.7,
+        "value": 91,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "consume",
+              "description": "This Soda looks edible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_787833726_2",
+        "type": "item",
+        "name": "Bag Of Chips",
+        "shortname": "chips",
+        "position": {
+          "lon": -83.0501921,
+          "lat": 42.3147764
+        },
+        "description": "A bag of chips, still crispy and delicious.",
+        "weight": 0.5,
+        "value": 37,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Bag Of Chips might be useful somewhere."
+            },
+            {
+              "type": "equip",
+              "description": "This Bag Of Chips could be worn or wielded."
+            }
+          ]
+        }
+      }
+    ],
+    "quest_hooks": [
+      {
+        "type": "delivery",
+        "destination": "place_2723703592",
+        "description": "This Energy Drink should be delivered to The Windsor Beer Exchange.",
+        "reward": "A sense of accomplishment and maybe a tip!"
+      }
+    ]
+  },
+  {
+    "id": "place_787833803",
+    "type": "place",
+    "name": "WinCity Hakka;Wincity Hakka",
+    "shortname": "hakka",
+    "position": {
+      "lon": -83.0508727,
+      "lat": 42.3145425
+    },
+    "description": "WinCity Hakka;Wincity Hakka: A restaurant specializing in chinese;asian cuisine, with a menu featuring local flavors. Someone might be expecting a delivery here.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_787833926",
+    "type": "place",
+    "name": "Rise N' Shine Diner",
+    "shortname": "diner",
+    "position": {
+      "lon": -83.0504201,
+      "lat": 42.3147458
+    },
+    "description": "Rise N' Shine Diner: A restaurant specializing in coffee_shop;american;sandwich;breakfast;burger;regional cuisine, with a menu featuring local flavors.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "culinary",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Rise N' Shine Diner would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_856120232",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0519977,
+      "lat": 42.3113241
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "recreational",
+      "interactions": [
+        {
+          "type": "investigate",
+          "description": "There's something unusual about this Mysterious Object."
+        },
+        {
+          "type": "observe",
+          "description": "You notice something interesting at this Mysterious Object."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_897639496",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0466201,
+      "lat": 42.3115874
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "hide",
+          "description": "This Mysterious Object would be a good hiding spot."
+        }
+      ]
+    }
+  },
+  {
+    "id": "place_1085883743",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0417629,
+      "lat": 42.3174047
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "item_1089306611_0",
+    "type": "item",
+    "name": "Stick",
+    "shortname": "stick",
+    "position": {
+      "lon": -83.0444869,
+      "lat": 42.3164006
+    },
+    "description": "A stick you found.",
+    "weight": 1.1,
+    "value": 46,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": [
+        {
+          "type": "use_on_target",
+          "description": "This Stick might be useful somewhere."
+        }
+      ]
+    },
+    "hidden_items": [
+      {
+        "id": "item_1089306611_1",
+        "type": "item",
+        "name": "Interesting Rock",
+        "shortname": "rock",
+        "position": {
+          "lon": -83.0444869,
+          "lat": 42.3164006
+        },
+        "description": "A geode with crystal formations inside.",
+        "weight": 0.1,
+        "value": 5,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Interesting Rock might be useful somewhere."
+            }
+          ]
+        }
+      },
+      {
+        "id": "item_1089306611_2",
+        "type": "item",
+        "name": "Leaf",
+        "shortname": "leaf",
+        "position": {
+          "lon": -83.0444869,
+          "lat": 42.3164006
+        },
+        "description": "An autumn leaf with vibrant red hues.",
+        "weight": 1.3,
+        "value": 50,
+        "quest_metadata": {
+          "rarity": "common",
+          "category": "general",
+          "interactions": [
+            {
+              "type": "use_on_target",
+              "description": "This Leaf might be useful somewhere."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "place_1089306641",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0510511,
+      "lat": 42.3157035
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_1089306645",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0515599,
+      "lat": 42.3164367
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_1089306646",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0519413,
+      "lat": 42.3166564
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_1243799705",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0458324,
+      "lat": 42.318085
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_1246081339",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0494431,
+      "lat": 42.3150186
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "place_1253427223",
+    "type": "place",
+    "name": "Mysterious Object",
+    "shortname": "object",
+    "position": {
+      "lon": -83.0512792,
+      "lat": 42.3137507
+    },
+    "description": "A place that catches your attention.",
+    "canPickup": false,
+    "quest_metadata": {
+      "rarity": "common",
+      "category": "general",
+      "interactions": []
+    }
+  },
+  {
+    "id": "npc_7357389845_1574",
+    "type": "npc",
+    "name": "Local Resident",
+    "shortname": "local_resident",
+    "position": {
+      "lon": -83.0517856,
+      "lat": 42.3175757
+    },
+    "description": "A friendly local resident who knows the area well. \"Hello there! Beautiful day, isn't it?\"",
+    "associated_place": "place_7357389845"
+  },
+  {
+    "id": "npc_304470318_5973",
+    "type": "npc",
+    "name": "Park Ranger",
+    "shortname": "park_ranger",
+    "position": {
+      "lon": -83.0406459,
+      "lat": 42.3114266
+    },
+    "description": "A park ranger who protects natural resources. \"I love meeting new people. Where are you from?\"",
+    "associated_place": "place_304470318"
+  },
+  {
+    "id": "npc_3090114265_3050",
+    "type": "npc",
+    "name": "Usher",
+    "shortname": "usher",
+    "position": {
+      "lon": -83.0402307,
+      "lat": 42.317127
+    },
+    "description": "An usher who guides patrons to their seats. \"The city council meetings are held every second Tuesday of the month.\"",
+    "associated_place": "place_3090114265"
+  },
+  {
+    "id": "npc_7357389846_5821",
+    "type": "npc",
+    "name": "Local Resident",
+    "shortname": "local_resident",
+    "position": {
+      "lon": -83.0514202,
+      "lat": 42.3176927
+    },
+    "description": "A friendly local resident who knows the area well. \"I love meeting new people. Where are you from?\"",
+    "associated_place": "place_7357389846"
+  },
+  {
+    "id": "npc_12273490612_4228",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0473126,
+      "lat": 42.3186433
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Seasonal planting schedules maximize bloom times throughout the year.\"",
+    "associated_place": "place_12273490612"
+  },
+  {
+    "id": "npc_10964456674_5568",
+    "type": "npc",
+    "name": "Park Ranger",
+    "shortname": "park_ranger",
+    "position": {
+      "lon": -83.0409322,
+      "lat": 42.311351
+    },
+    "description": "A park ranger who protects natural resources. \"I've lived here my whole life. This neighborhood has such character!\"",
+    "associated_place": "place_10964456674"
+  },
+  {
+    "id": "npc_506480488_1199",
+    "type": "npc",
+    "name": "Waiter",
+    "shortname": "waiter",
+    "position": {
+      "lon": -83.0450042,
+      "lat": 42.3158924
+    },
+    "description": "A courteous waiter who takes orders and serves meals. \"Complimentary bread and butter are served with every table.\"",
+    "associated_place": "place_506480488"
+  },
+  {
+    "id": "npc_13051117927_7125",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.046435,
+      "lat": 42.3188571
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Seasonal planting schedules maximize bloom times throughout the year.\"",
+    "associated_place": "place_13051117927"
+  },
+  {
+    "id": "npc_1722508185_5328",
+    "type": "npc",
+    "name": "Waiter",
+    "shortname": "waiter",
+    "position": {
+      "lon": -83.0506921,
+      "lat": 42.3145472
+    },
+    "description": "A courteous waiter who takes orders and serves meals. \"I highly recommend the chef's tasting menu for a complete experience.\"",
+    "associated_place": "place_1722508185"
+  },
+  {
+    "id": "npc_506482045_8677",
+    "type": "npc",
+    "name": "Chef",
+    "shortname": "chef",
+    "position": {
+      "lon": -83.0443635,
+      "lat": 42.3165695
+    },
+    "description": "A master chef who creates culinary delights in the kitchen. \"Welcome to our restaurant! Today's special is absolutely divine.\"",
+    "associated_place": "place_506482045"
+  },
+  {
+    "id": "npc_7357389913_2497",
+    "type": "npc",
+    "name": "Local Resident",
+    "shortname": "local_resident",
+    "position": {
+      "lon": -83.0454207,
+      "lat": 42.3183613
+    },
+    "description": "A friendly local resident who knows the area well. \"I've lived here my whole life. This neighborhood has such character!\"",
+    "associated_place": "place_7357389913"
+  },
+  {
+    "id": "npc_7357389840_5867",
+    "type": "npc",
+    "name": "Local Resident",
+    "shortname": "local_resident",
+    "position": {
+      "lon": -83.0531363,
+      "lat": 42.3173625
+    },
+    "description": "A friendly local resident who knows the area well. \"Don't forget to vote in the upcoming municipal elections!\"",
+    "associated_place": "place_7357389840"
+  },
+  {
+    "id": "npc_9793552351_3439",
+    "type": "npc",
+    "name": "Passerby",
+    "shortname": "passerby",
+    "position": {
+      "lon": -83.0413559,
+      "lat": 42.3179081
+    },
+    "description": "An ordinary person going about their daily business. \"The community center offers classes on everything from yoga to woodworking.\"",
+    "associated_place": "place_9793552351"
+  },
+  {
+    "id": "npc_13051118280_4725",
+    "type": "npc",
+    "name": "Playground Supervisor",
+    "shortname": "playground_supervisor",
+    "position": {
+      "lon": -83.0448859,
+      "lat": 42.3191066
+    },
+    "description": "A supervisor who watches over children at play. \"Don't forget to vote in the upcoming municipal elections!\"",
+    "associated_place": "place_13051118280"
+  },
+  {
+    "id": "npc_787833926_5374",
+    "type": "npc",
+    "name": "Chef",
+    "shortname": "chef",
+    "position": {
+      "lon": -83.0504201,
+      "lat": 42.3147458
+    },
+    "description": "A master chef who creates culinary delights in the kitchen. \"Everything on our menu is made fresh daily with local ingredients.\"",
+    "associated_place": "place_787833926"
+  },
+  {
+    "id": "npc_7357389412_1433",
+    "type": "npc",
+    "name": "Passerby",
+    "shortname": "passerby",
+    "position": {
+      "lon": -83.0449643,
+      "lat": 42.3179468
+    },
+    "description": "An ordinary person going about their daily business. \"I love meeting new people. Where are you from?\"",
+    "associated_place": "place_7357389412"
+  },
+  {
+    "id": "npc_11796096614_5672",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0394765,
+      "lat": 42.3163594
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Integrated pest management protects plants without harmful chemicals.\"",
+    "associated_place": "place_11796096614"
+  },
+  {
+    "id": "npc_10964456676_4028",
+    "type": "npc",
+    "name": "Park Ranger",
+    "shortname": "park_ranger",
+    "position": {
+      "lon": -83.0403192,
+      "lat": 42.3116229
+    },
+    "description": "A park ranger who protects natural resources. \"The community center offers classes on everything from yoga to woodworking.\"",
+    "associated_place": "place_10964456676"
+  },
+  {
+    "id": "npc_13051081284_6092",
+    "type": "npc",
+    "name": "Park Ranger",
+    "shortname": "park_ranger",
+    "position": {
+      "lon": -83.0487023,
+      "lat": 42.3181299
+    },
+    "description": "A park ranger who protects natural resources. \"The community center offers classes on everything from yoga to woodworking.\"",
+    "associated_place": "place_13051081284"
+  },
+  {
+    "id": "npc_12273490601_8720",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0516531,
+      "lat": 42.3173797
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Our landscaping design promotes sustainability and beauty.\"",
+    "associated_place": "place_12273490601"
+  },
+  {
+    "id": "npc_787820286_2460",
+    "type": "npc",
+    "name": "Chef",
+    "shortname": "chef",
+    "position": {
+      "lon": -83.0430735,
+      "lat": 42.312074
+    },
+    "description": "A master chef who creates culinary delights in the kitchen. \"I've been perfecting this recipe for years. You're in for a treat!\"",
+    "associated_place": "place_787820286"
+  },
+  {
+    "id": "npc_9793573195_8783",
+    "type": "npc",
+    "name": "Hostess",
+    "shortname": "hostess",
+    "position": {
+      "lon": -83.0404486,
+      "lat": 42.3173605
+    },
+    "description": "A welcoming hostess who seats guests. \"Welcome! How many will be dining with us this evening?\"",
+    "associated_place": "place_9793573195"
+  },
+  {
+    "id": "npc_609792842_6304",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0547155,
+      "lat": 42.3160592
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Native plants require less water and attract beneficial wildlife.\"",
+    "associated_place": "place_609792842"
+  },
+  {
+    "id": "npc_721980386_4054",
+    "type": "npc",
+    "name": "Hostess",
+    "shortname": "hostess",
+    "position": {
+      "lon": -83.0463954,
+      "lat": 42.3159348
+    },
+    "description": "A welcoming hostess who seats guests. \"Welcome! How many will be dining with us this evening?\"",
+    "associated_place": "place_721980386"
+  },
+  {
+    "id": "npc_11796084305_5019",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0404364,
+      "lat": 42.3178676
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Proper lawn maintenance requires regular mowing and fertilization.\"",
+    "associated_place": "place_11796084305"
+  },
+  {
+    "id": "npc_7357389839_2294",
+    "type": "npc",
+    "name": "Local Resident",
+    "shortname": "local_resident",
+    "position": {
+      "lon": -83.0528896,
+      "lat": 42.3172811
+    },
+    "description": "A friendly local resident who knows the area well. \"I love meeting new people. Where are you from?\"",
+    "associated_place": "place_7357389839"
+  },
+  {
+    "id": "npc_10964456677_4695",
+    "type": "npc",
+    "name": "Groundskeeper",
+    "shortname": "groundskeeper",
+    "position": {
+      "lon": -83.0405565,
+      "lat": 42.3116468
+    },
+    "description": "A groundskeeper who maintains the park facilities. \"Native plants require less water and attract beneficial wildlife.\"",
+    "associated_place": "place_10964456677"
+  }
+]
